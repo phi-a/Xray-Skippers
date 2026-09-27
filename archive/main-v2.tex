@@ -1,0 +1,347 @@
+\documentclass[a4paper,11pt,
+colorlinks=true,urlcolor=blue,anchorcolor=blue,citecolor=blue,filecolor=blue,linkcolor=blue,menucolor=blue,linktocpage=true,pdfa=true,hidelinks]{article}
+\usepackage{jinstpub} % official JINST class
+
+% --- Math & symbols ---
+\usepackage{siunitx}
+
+% --- Figures & Tables & Graphics ---
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{multirow}
+\usepackage{booktabs, tabularx}
+% --- Links ---
+
+% --- Custom commands (add only what you need) ---
+\sisetup{separate-uncertainty=true}
+\newcommand{\ion}[2]{\ensuremath{\mathrm{#1\,\textsc{#2}}}} % e.g., \ion{Fe}{XXV}
+\newcommand{\FeKalpha}{\ion{Fe}{XXV}\,K$\alpha$} % convenience (optional)
+\newcommand{\FeLyalpha}{\ion{Fe}{XXVI}\,Ly$\alpha$}
+\newcommand{\FeFiftyFive}{\ensuremath{^{55}\mathrm{Fe}}}
+
+\newcommand{\e}{e$^-$}
+\newcommand{\dru}{\ensuremath{\mathrm{keV^{-1}\,kg^{-1}\,d^{-1}}}}
+
+\definecolor{deepiris}{RGB}{93,63,211} % custom reference color
+\newcommand{\phx}[1]{\textcolor{deepiris}{#1}}
+\newcommand{\ns}[1]{\textcolor{violet}{#1}}
+\newcommand{\Fe}{$Fe^55$}
+\newcommand{\omag}[1]{\mbox{$\mathcal{O}(\mbox{#1})$}}
+
+\newcommand{\je}[1]{{\color{green}{JE:#1}}}
+\usepackage[normalem]{ulem}
+
+%%%%%%%%%%% !!!!!! REQUIRED - FILL OUT METADATA HERE !!!!!!!! %%%%%%%%%%%%%%
+%  	Report Number - fill in Report Number sent to you (see info below)
+%   DOI Statement - fill in DOI sent to you 
+%   Month Year - fill in Month and Year of Publication
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\GBnumber}{X}
+\newcommand{\DOI}{https://doi.org/10.6028/NIST.SP.1190GB-XX}
+\newcommand{\monthyear}{Month Year}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%   	BEGIN DOCUMENT 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+
+\vfill
+% Thinking of a new narrative to spin this that leaves open a follow-up with the flight skippers, thined and configured for darkness. This will give us more time to get and test flight-like samples and better data.
+\title{X-ray Characterization of thick and fully-depleted p-channel skipper-CCDs for the DarkNESS mission}
+
+% --- Authors ---
+% Modify as you see fit
+\author[a,1]{Phoenix Alpine,\note{Corresponding author.}}
+\author[b,1]{Nathan Saffold,}
+% \author[b]{Ana M. Botti,}
+% \author[b]{Brenda A. Cervantes-Vergara,}
+% \author[b]{Claudio R. Chavez,}
+% \author[b,d]{Alex Drlica-Wagner,}
+% \author[e]{Rouven Essig,}
+% \author[b,d]{Juan Estrada,}
+% \author[f]{Erez Etzion,}
+% \author[b]{Roni Harnik,}
+% \author[a]{Michael Lembeck,}
+% \author[i,j]{Santiago E. Perez,}
+% \author[h]{Bernard J. Rauscher,}
+%\author[b,g,1]{Nathan Saffold,}
+% \author[b]{Javier Tiffenberg,}
+% \author[b]{Sho Uemura}
+\author[]{and Friends}
+
+% --- Affiliations ---
+\affiliation[a]{University of Illinois, Urbana-Champaign, IL, 61801, USA}
+% \affiliation[b]{Fermi National Accelerator Laboratory, Batavia, IL 60510, USA}
+% % \affiliation[c]{Instituto de Inv. en Ing. El\'ectrica ``Alfredo C. Desages'' (IIIE) CONICET, Bah\'ia Blanca, Argentina}
+% \affiliation[d]{Department of Astronomy and Astrophysics, University of Chicago, Chicago, IL 60637, USA}
+% \affiliation[e]{C.N.~Yang Institute for Theoretical Physics, Stony Brook University, Stony Brook, NY 11794, USA}
+% \affiliation[f]{School of Physics and Astronomy, Tel Aviv University, Tel Aviv, 69978, Israel}
+% \affiliation[g]{Kavli Institute for Cosmological Physics, University of Chicago, Chicago, IL 60637, USA}
+% \affiliation[h]{NASA Goddard Space Flight Center, Greenbelt, MD, USA}
+% \affiliation[i]{Universidad de Buenos Aires, Facultad de Ciencias Exactas y Naturales, Departamento de Física, Buenos Aires, Argentina}
+% \affiliation[j]{CONICET – Universidad de Buenos Aires, Instituto de Física de Buenos Aires (IFIBA), Buenos Aires, Argentina}
+
+% --- Emails ---
+\emailAdd{alpine2@illinois.edu}
+\emailAdd{nsaffold@fnal.gov}
+
+\abstract{
+Thick, fully-depleted p-channel skipper charge-coupled devices (skipper-CCDs) provide low readout noise and high quantum efficiency for 1--10~keV X-rays. DarkNESS plans to operate skipper-CCDs in low-Earth orbit (LEO), where trapped protons produce displacement damage, creating lattice defects that act as charge traps and increase charge-transfer inefficiency (CTI), degrading spectral response. This work measures the X-ray line response of skipper-CCDs before and after proton irradiation and quantifies the associated energy-resolution degradation. A device was exposed to 217~MeV protons at a fluence of $8.4\times10^{10}\,\mathrm{p\,cm^{-2}}$, corresponding to a displacement-damage dose more than an order of magnitude above the three-year LEO expectation for representative mid-inclination and Sun-synchronous orbits. Calibration data from a $^{55}$Fe source were used to compare the Mn--K$\alpha$ and Mn--K$\beta$ response of the beam-exposed quadrant to adjacent unexposed quadrants and to a non-irradiated reference. 
+%\je{\sout{The calibration spectra are fit to quantify the total energy resolution and determine its contributions from Fano statistics, electronic read noise, and radiation-induced charge-transfer inefficiency.}} 
+The irradiated quadrant exhibits a twofold increase in Mn--K$\alpha$ FWHM and enhanced low-energy tailing, consistent with radiation-induced charge traps that produce deferred charge and increased CTI.
+}
+
+
+\maketitle
+\thispagestyle{empty}
+\pagenumbering{arabic} 
+
+\section{Introduction}
+\label{intro}
+% DarkNESS mission concept and science goals
+% Why X-ray energy resolution matters (3.5 keV line)
+
+The Dark matter Nanosatellite Equipped with Skipper Sensors (DarkNESS) mission will deploy a 6U CubeSat in low-Earth orbit (LEO) to search for dark matter using skipper charge-coupled devices (skipper-CCDs). The mission targets two dark matter channels: electron recoils from strongly interacting sub-GeV dark matter and X-ray lines from decaying dark matter. For the X-ray channel, the instrument's energy resolution determines the analysis window used to search for narrow spectral features, such as the $\sim$3.5\,keV excess~\cite{bulbul:2014APJ}. Since skipper-CCDs detect ionization, the Fano factor limits the achievable energy resolution, but operating near the Fano limit minimizes the background integrated within each energy bin. The mission targets the Galactic Center to accumulate a $1$\,Ms exposure, using wide-field photometry to resolve statistical excesses in the X-ray band. In parallel with its science program, DarkNESS serves as a technology demonstrator, qualifying skipper-CCD operation in the space environment and raising their technology readiness level for future applications.
+
+DarkNESS employs four thick, fully-depleted skipper-CCDs that provide sub-electron readout noise and high quantum efficiency in the 1–10 keV band. Previous studies of thick, fully-depleted p-channel skipper-CCDs confirmed stable readout and charge transfer after 217\,MeV proton exposure to a fluence that exceeds the expected multi-year LEO dose~\cite{vergara:2024Oscura,roach:2024ProtonIrradiation,vergara:2025JINST}. However, the impact of radiation damage on spectral resolution has not been studied. This work reports the $^{55}$Fe X-ray response of an irradiated skipper-CCD sensor, and compares it to non-irradiated reference sensors. The analysis quantifies changes in gain and total energy resolution arising from radiation-induced charge transfer inefficiency (CTI). We use the measured spectral broadening \ns{and efficiency loss} to model spectral degradation under representative LEO trapped-proton environments, establishing the end-of-life performance baseline for the DarkNESS decaying dark matter search. 
+
+The remainder of this paper is organized as follows. Section~\ref{skipperCCD} summarizes the skipper-CCD architecture and the DarkNESS detector configuration. Section~\ref{irradiation} describes the proton-irradiation campaign and the laboratory reference dose. Section~\ref{methods} outlines the X-ray measurement setup, data analysis, and event-reconstruction procedure. Section~\ref{results} presents the measured spectral response before and after irradiation and uses these results to project end-of-life performance in representative LEO trapped-proton environments. Conclusions and future work are provided in Section~\ref{futurework}.
+
+
+\section{Skipper-CCD Technology}
+\label{skipperCCD}
+% How skipper readout works
+
+Skipper-CCDs are silicon imagers that achieve ultra-low readout noise through a floating-gate amplifier that enables repeated, non-destructive sampling of the charge in each pixel~\cite{moroni:2011skipperCCD}. By averaging $N_{\mathrm{samp}}$ samples of each pixel, the Skipper amplifier reduces the readout noise as $1/\sqrt{N_{\mathrm{samp}}}$, reaching sub-electron noise performance~\cite{tiffenberg:2017skipper}. This combination of sub-electron readout noise and low dark current has enabled world-leading sensitivity in rare-event searches~\cite{adari:2025SENSEI} and is well suited to a broad range of astronomical imaging applications~\cite{Marrufo_Villalpando_2024}. For X-ray detection, thick, fully-depleted skipper-CCDs provide high quantum efficiency at keV-scale energies while maintaining low readout noise.
+
+The sensors used in this study are fabricated on high-resistivity \textit{n}-type silicon as part of a prototype run for the Oscura experiment. They use a buried \textit{p}-channel architecture developed at Lawrence Berkeley National Laboratory (LBNL)~\cite{holland:2003LBNL}, which shows improved radiation tolerance compared with \textit{n}-channel designs~\cite{bebek:2002RadiationPchannel}. Full depletion across 725 $\mu$m provides high X-ray detection efficiency in the keV band, with an expected quantum efficiency of $99.6\%$ at 10~keV, and the skipper readout stage provides low readout noise to enable high energy resolution in the X-ray band~\cite{boyarsky:2007,figueroa:2015}. \je{(maybe you can say what is the efficiency for 10keV?)}
+
+\begin{table}[h]
+\centering
+\caption{Sensor Specifications and Operating Parameters \je{not totally clear to me in this table which parameters are Oscura and which darkness}}
+\label{tab:sensor_summary}
+\footnotesize
+\setlength{\tabcolsep}{4pt} 
+\begin{tabularx}{\linewidth}{
+    >{\raggedright\arraybackslash}X 
+    l 
+    @{\qquad}
+    >{\raggedright\arraybackslash}X 
+    l
+}
+\toprule
+\textbf{Sensor Parameter} & \textbf{Value} & \textbf{Operating Parameter} & \textbf{Value} \\
+\midrule
+Sensor type & Buried \textit{p}-ch & Operating Temperature & 153/(170)\textsuperscript{\textdagger} K \\
+Substrate & High-res \textit{n}-type & Backside Bias & -70/(-40)\textsuperscript{\textdagger} V\\
+Format & $1278\times1058$ & Depletion & Fully depleted \\
+Pixel pitch & $15~\mu$m & Single-sample Readout Noise & $<4 e^-$ RMS \\ 
+Readout & 4 skipper amps & Enterence Window\textsuperscript{\textdagger} & 50 nm Aluminum \\
+Si Thickness & 725/(500)\textsuperscript{\textdagger}~$\mu$m & & \\
+\bottomrule
+\multicolumn{4}{l}{\scriptsize \textsuperscript{\textdagger} \textit{DarkNESS configuration}}
+\end{tabularx}
+\end{table}
+
+
+% What makes these Oscura prototypes different from flight DarkNESS devices
+Although the Oscura prototype sensors form the basis of this study, they differ from the devices planned for the DarkNESS mission (see Table~\ref{tab:sensor_summary}). To suppress optical and near-infrared loading in LEO while preserving high transmission in the X-ray band of interest, DarkNESS flight sensors incorporate a 50~nm aluminum entrance window~\cite{Botti_ISPA24}. In addition, the silicon bulk is thinned from $725~\mu$m to a 500~$\mu$m target to reduce the number of pixels affected by charged-particle tracks during LEO operation~\cite{alpine:2025ASR}. These flight-driven modifications address the constraints of space-based operation, while the present characterization uses Oscura prototypes to quantify radiation-induced broadening effects in the skipper-CCD architecture.
+
+
+\section{Proton Irradiation}
+\label{irradiation}
+A skipper-CCD sensor was irradiated at the Northwestern Medicine Proton Center\footnote{ :https://www.protoncenter.nm.org/} using a clinical 217\,MeV proton therapy beam.  The proton beam delivers a monoenergetic, high-energy proton exposure, whereas the LEO environment consists of a broad trapped-proton spectrum. We aim to relate the beam-induced radiation damage in this sensor to the degradation expected during a multi-year mission in LEO. Establishing a quantitative link between these conditions requires a characterized laboratory reference dose.
+
+The sensor analyzed here was irradiated under the same conditions used in the proton-irradiation campaign described in Ref.~\cite{roach:2024ProtonIrradiation,vergara:2025ProtonDamage}. The sample was exposed unbiased and at room temperature to a uniform $1.8\times1.8~\mathrm{cm}^2$ beam profile delivering a fluence of $8.4\times10^{10}~\mathrm{p~cm^{-2}}$. This corresponds to a displacement-damage dose (DDD) of $1.6\times10^{8}~\mathrm{MeV~g^{-1}}$ (Si) and a total ionizing dose of $\sim$$\mbox{$2.9\times10^{11}$}\,\text{MeV g}^{-1}$, exceeding the cumulative damage expected over multi-year LEO exposures \je{can we give a number of years?}.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\textwidth]{figures/XRAY-radiation-configuration1.png}
+\caption{
+Sample arrangement during irradiation showing four skipper-CCDs with the beam center aligned at the sensor carrier. The CCD under study (red outline) contains four skipper readout amplifiers, one in each corner of the chip (fundamentals of the floating gate readout can be found in Ref.~\cite{moroni:2011skipperCCD}). The square-profile 217~MeV proton beam (rose overlay) delivers a fluence of \mbox{$8.4\times10^{10}\,\mathrm{p\,cm^{-2}}$}, corresponding to more than 100~years of equivalent LEO exposure. Data from \emph{amplifier~2} of the irradiated CCD (orange) are compared with the equivalent {amplifier~2} region of a non-irradiated reference CCD (iris). The beam-exposed quadrant read out through \emph{amplifier~4} provides the directly irradiated comparison region.
+}
+\label{fig:configuration}
+\end{figure}
+
+During irradiation, the sensors were mounted on a CCD carrier in a 2$\times$2 array such that the beam passed through the central point where the four devices meet (Fig.~\ref{fig:configuration}). Each sensor has four amplifiers, one in each corner, that provide independent readout of the device’s four quadrants. In this configuration, one quadrant of each sensor received the full beam fluence, while the remaining three quadrants provide unirradiated reference regions. For the irradiated sensor studied in this work, quadrant~4 (BI4) received the full beam fluence, while the remaining three quadrants serve as reference regions. Quadrant~2 on the same sensor (IA2) provides the primary non-irradiated region for this analysis, since it is furthest from the beam center. A non-irradiated prototype skipper-CCD was also studied for comparison, with quadrant~2 (NI2) selected for analysis.
+
+The measured displacement-damage dose of $1.6\times10^{8}\,\mathrm{MeV\,g^{-1}}$ serves as the laboratory anchor for interpreting radiation-induced performance degradation in the context of LEO operation. Because the proton beam is monoenergetic, the fluence--dose relation directly calibrates the effective non-ionizing energy loss (NIEL) at 217~MeV through $\mathrm{DDD}=\Phi\,\mathrm{NIEL}(E)$~\cite{Summers_1994}. This calibration fixes the normalization of the
+NIEL--energy function used to fold AP9 trapped-proton spectra into a predicted displacement-damage dose rate for representative DarkNESS orbits. The resulting mapping links the measured broadening in Section~\ref{sec:spectra} to the expected degradation of spectral resolution in orbit.
+
+\section{Methods}
+\label{methods}
+
+\subsection{Experimental Setup}
+Energy resolution measurements were performed in a vacuum chamber operated below $10^{-4}$\,Torr. The skipper-CCD detector is mounted within a copper fixture, which is thermally anchored to a custom-machined temperature control plate. This plate is directly coupled to the cold tip of an Edwards PCC Compact Cryocooler, providing the primary cooling interface. Temperature stabilization at 153\,K is maintained by a resistive heater and a platinum RTD embedded in the plate. Both elements are connected through vacuum feedthroughs to a LakeShore temperature controller, which provides closed-loop feedback for thermal stability throughout the data acquisition run. A ${}^{55}$Fe calibration source is affixed to the interior wall of the vacuum chamber, positioned a few centimeters from the detector’s front surface. Detector biasing and clocking voltages are supplied by the Low Threshold Acquisition (LTA) electronics system~\cite{cancelo_2020}, with a bias voltage of $-70$\ \je{(you mean negative, vsub is positive?)},V applied to the back surface of the skipper-CCD to deplete the silicon bulk. The LTA system interfaces with the control computer via Ethernet, and image data are recorded in the FITS format for downstream processing.
+
+\subsection{Image Processing}
+All datasets were processed with a Python-based pipeline that performed skipper-sample averaging and baseline subtraction on each quadrant. Each raw image contains ten non-destructive samples per pixel; these samples were reshaped into per-pixel stacks and averaged to reduce the electronic noise as $\sigma_{1}/\sqrt{N_{\mathrm{samp}}}$, where $\sigma_{1}$ is the single-sample noise. The overscan pixel distributions provide a measure of the readout noise, but some overscan pixels contain charge due to energy depositions in the serial register during readout. To obtain a robust estimate of the read noise, we computed the median and median absolute deviation (MAD) of the overscan pixel values, masked pixels deviating by more than three MADs from the median, and converted the MAD of the remaining pixels to a Gaussian-equivalent standard deviation. The unmasked overscan pixels defined both the per-frame noise ($\sigma_{\rm read}$) and the pedestal level used for baseline correction. The image pedestal is subtracted row by row, and then the median of each column is subtracted column by column to correct residual column-dependent offsets introduced by vertical-shift transients. This preprocessing produces a bias- and baseline-corrected image that is used for X-ray event extraction.
+
+\subsection{X-ray Extraction}
+X-ray events were extracted using a thresholded, connected-component algorithm applied to the processed images. A high event threshold (9$\sigma_{read}$) seeded clusters, and a lower split threshold (3$\sigma_{read}$) collected neighboring pixels sharing charge from the same interaction. Pixels above the split threshold were grouped using 4-neighbor connectivity to reconstruct the compact geometries expected from keV-scale X-ray absorption. For each connected region, cluster properties (including total energy, peak pixel energy, energy-weighted centroid, pixel multiplicity, and bounding-box dimensions) were calculated directly from the pixel values in analog-to-digital units (ADU). \je{(probably good to say what is the noise $sigma$ on the images, and it is likely that it is not readout noise only because of background)}
+
+Cluster morphology was classified with a topology-based grade scheme, shown in Fig.~\ref{fig:morphology}. “Single,” “2-split,” and “L-split” grades denote compact charge packets occupying one or a few adjacent pixels. A “C-split” grade identifies short, column-aligned sequences produced by deferred charge from charge-transfer inefficiency; these appear as three or more vertically aligned pixels with minimal lateral extent. Regions with large pixel counts, pronounced elongation, or irregular shapes were labeled “extended.” Extended clusters (cosmic-ray tracks and long ionization trails) were removed using cuts on pixel count and aspect ratio. The validated event catalog contains the clustered Mn--K$\alpha$ and K$\beta$ interactions used for spectroscopic analysis.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=1\textwidth]{figures/XRAY-morpholoy1.png}
+\caption{Thresholded 4-neighbor connected-component clustering. (Left) A $64 \times 64$ pixel tile of the pedestal-subtracted image with values in units of readout noise ($\sigma$). The scale highlights pixels above the split threshold ($3\sigma$) used to collect charge and the event threshold ($9\sigma$) used to seed clusters. (Right) The corresponding segmentation mask. Events are classified by topological grade, including comic ray tracks (orange), single-pixel (red), 2-split (cyan), L-split (purple), and extended (green). The C-split grade (yellow) identifies column-wise trails from vertical CTI.}
+\label{fig:morphology}
+\end{figure}
+
+
+
+\subsection{Spectral measurements}
+To assess the gain and energy resolution of the skipper-CCDs, we constructed a histogram of the cluster energies in ADU, selecting clusters that passed the morphology criteria described above. The calibration is performed using the Mn--K$\alpha$ (5.895\,keV) and Mn--K$\beta$ (6.49\,keV) lines. The two lines were fit with a constrained double-Gaussian model whose centroid ratio and relative amplitude were fixed to the known Mn K$\alpha$/K$\beta$ transition energies and branching ratios. The Gaussian width provided the instrumental energy resolution at 5.895~keV, and the centroid separation ($\Delta E_{\beta-\alpha}$) served as an energy-scale check. The measured K$\alpha$ variance was decomposed into contributions from Fano statistics, electronic read noise, and a residual broadening term attributed to radiation-induced charge-transfer losses. Spatial uniformity was assessed by tracking the raw-pixel flux (in ADU) as a function of column index to identify gain variations along the vertical transfer direction. The resulting gain, FWHM, and residual broadening for each amplifier region form the laboratory inputs to the DarkNESS performance models.
+
+
+\section{Results}
+\label{results}
+\subsection{Gain, Energy Resolution, and Charge Transfer Performance}
+\label{sec:spectra}
+To quantify the impact of radiation damage on spectral performance, we compare the $^{55}$Fe energy resolution of the quadrant that was irradiated in the proton beam (BI4) with the two non-irradiated reference quadrants (NI2 and IA2). Figure~\ref{fig:histograms} shows the full-quadrant spectra, and Table~\ref{tab:result} summarizes the corresponding gain and energy resolution parameters. Each quadrant's performance is also evaluated using a separate dataset of 100-row images that restricts the active area to pixels near the serial register, thereby minimizing contributions from vertical charge-transfer inefficiency (CTI). While the amplifier gain varies by $\sim$10--15\% between quadrants, the 100-row datasets recover a Mn-K$\beta$--K$\alpha$ centroid separation that agrees with the theoretical 595~eV spacing to within a small fraction of the instrumental resolution ($<$0.1 FWHM). Furthermore, the irradiated quadrant (BI4) improves from a distorted separation of 622.9~eV in the full quadrant to 600.7~eV in the 100-row dataset, suggesting that the spectral degradation observed in the full-quadrant data arises from charge-transfer effects rather than gain instability.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=1\textwidth]{figures/XRAY-histogram1.png}
+\caption{
+Full-quadrant $^{55}$Fe X-ray spectra for the non-irradiated reference quadrant (NI2), the adjacent quadrant of the irradiated sensor (IA2), and the beam-exposed quadrant (BI4). Points with cross-mark error bars show the measured cluster-energy distributions, and solid curves give the best-fit double-Gaussian model to the Mn--K$\alpha$ and Mn--K$\beta$ lines. The vertical dashed lines mark the nominal Mn--K$\alpha$ (5.895~keV) and Mn--K$\beta$ (6.490~keV) peak energies. Relative to NI2, IA2 exhibits only modest broadening of the Mn--K$\alpha$ line, whereas BI4 shows a factor-of-two increase in FWHM and pronounced low-energy tailing associated with radiation-induced displacement damage.}
+\label{fig:histograms}
+\end{figure}
+
+%==========================================
+% LaTeX Table: Calibration and Resolution
+%==========================================
+\begin{table}[htbp]
+\centering
+\caption{Spectral Calibration and Resolution}
+\label{tab:result}
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}cccc}
+\toprule
+\textbf{Sample} & \textbf{Gain [ADU/e$^-$]} & \textbf{FWHM [eV]} & $\Delta E_{\beta-\alpha}$ \textbf{[eV]} & $\chi^2$/ndf \\
+\midrule
+\multicolumn{5}{c}{\textit{full quadrant exposures}} \\
+NI2          & $202.99 \pm 0.02$ & $169 \pm 1$ & 585.1 & 248.1/111 (2.24) \\
+IA2          & $177.55 \pm 0.04$ & $197 \pm 2$ & 583.7 & 152.6/88 (1.73) \\
+BI4          & $171.12 \pm 0.14$ & $352 \pm 9$ & 622.9 & 196.9/143 (1.38) \\
+\midrule
+\multicolumn{5}{c}{\textit{100-row exposures}} \\
+NI2          & $203.42 \pm 0.04$ & $167 \pm 2$ & 587.7 & 99.8/92 (1.08) \\
+IA2          & $178.48 \pm 0.05$ & $181 \pm 3$ & 579.0 & 100.4/92 (1.09) \\
+BI4          & $172.80 \pm 0.14$ & $250 \pm 9$ & 600.7 & 95.8/99 (0.97) \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Examining the two non-irradiated quadrants, IA2 exhibits a modest but measurable broadening relative to NI2, with $\sim$13\% larger FWHM for the Mn--K$\alpha$ line in the full-quadrant dataset. IA2 also shows a slightly steeper vertical-transfer slope than NI2 (Fig.~\ref{fig:transfer}), consistent with a small increase in parallel CTI. Since parallel CTI increases with the number of charge transfers, it primarily affects full-quadrant images and has less influence on 100-row images, which sample only pixels near the serial register. Accordingly, the IA2 100-row FWHM is substantially closer to NI2.
+
+The irradiated quadrant BI4 shows a qualitatively different behavior. In the full-quadrant data, BI4 exhibits a substantially broadened Mn–K$\alpha$ peak ($352\pm9$ eV), far exceeding the 170--200\,eV widths in NI2 and IA2. The BI4 spectrum also exhibits a pronounced low-energy tail (Fig.~\ref{fig:histograms}), indicating energy loss during charge transfer. This degradation correlates with the substantially higher trap density measured in the irradiated region ($\sim$$4\times 10^{-2}$ pix$^{-1}$), more than an order of magnitude larger than in IA2~\cite{vergara:2025ProtonDamage}. Restricting the analysis to the 100-row BI4 dataset reduces the fitted FWHM from $352\pm9$~eV to $250\pm9$~eV, which is consistent with trap-induced charge-transfer losses. The strong dependence on the transfer distance indicates that vertical CTI, rather than changes in amplifier gain or electronic noise, is the dominant source of spectral degradation in the irradiated quadrant.
+
+The charge-transfer curves, shown in Fig.~\ref{fig:transfer}, further support this interpretation. NI2 and IA2 display shallow and nearly parallel trends in pixel median as a function of Y-position, indicating minimal charge loss across the transfer length. In contrast, BI4 exhibits a significantly steeper slope with transfer distance, consistent with increased CTI. Linear fits to these trends yield a BI4 CTI approximately six times that of NI2, while IA2 remains within a factor of two of the non-irradiated reference. The larger CTI observed in BI4 is consistent with the elevated trap densities measured in Ref.~\cite{vergara:2025ProtonDamage}. This indicates that the dominant radiation damage is confined to the beam-exposed region and manifests primarily through increased CTI.
+
+The increased CTI in the irradiated quadrant also leads to a redistribution of event morphologies through grade morphing~\cite{Townsley_2002}. During charge transfer, radiation-induced traps capture and subsequently release charge, producing deferred charge that appears as column-aligned trailing pixels for the clocking sequence used in this work. Compact X-ray events that would be classified as single- or few-pixel clusters in non-irradiated regions can therefore be reclassified as C-split or extended clusters in the presence of elevated CTI. This effect is reflected in Table~\ref{tab:morphology}, which shows a substantial suppression of compact event grades and a corresponding increase in non-compact morphologies in BI4 relative to NI2 and IA2. Because the event-selection criteria reject extended clusters, grade morphing directly reduces the effective detection efficiency for X-ray events in the irradiated region.
+%\ns{This is a new, does it makes sense to use the IA2--BI4 comparison to assess how grade morphing develops per DDD. This could manifest as an efficiency loss, but it depends on how we do the clustering, we could be less strict on the clustering to recover the charge trails.}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=1\textwidth]{figures/XRAY-yTransfer-vs-PixelValue.png}
+  \caption{Median raw pixel value as a function of vertical transfer distance for NI2, IA2, and BI4. 
+  NI2 and IA2 show shallow, nearly parallel slopes, indicating minimal charge-transfer inefficiency (CTI), 
+  while BI4 exhibits a steeper decline consistent with increased CTI in the irradiated quadrant.}
+  \label{fig:transfer}
+\end{figure}
+
+
+
+% ======================================================================
+% LaTeX Table 5: Cluster Morphology
+% ======================================================================
+\begin{table}[h]
+\centering
+\caption{Cluster Morphology Distribution (per image)}
+\label{tab:morphology}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccc}
+\toprule
+\textbf{Sample} & \textbf{Single} & \textbf{2-Split} & \textbf{L-Split} & \textbf{C-Split} & \textbf{Extended} \\
+\midrule
+\multicolumn{6}{c}{\textit{100-row exposures}} \\
+NI2          & 29 & 58  & 68  & 16  & 140 \\
+IA2          & 20 & 40  & 49  & 20  & 156 \\
+BI4          & 1  & 11  & 29  & 3   & 193 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+
+
+Figure~\ref{fig:segmented_spectra} presents the Mn--K$\alpha$ spectra for 100-row slices of the active area in IA2 and BI4. The normalized spectra illustrate that BI4 retains a broader K$\alpha$ peak with enhanced low-energy tailing even when restricted to a common transfer length, whereas IA2 remains symmetric and nearly identical. This comparison reveals that the observed broadening is not an artifact of gain variation or amplifier degradation, but reflects intrinsic charge-transfer and collection losses in the irradiated segment.
+
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=1\textwidth]{figures/XRAY-GAIN-segmentation1.png}
+  \caption{Mn--K$\alpha$ spectra for vertically segmented, 100-row subsets in NI2, IA2, and BI4. 
+  The BI4 segments display broadened peaks with enhanced low-energy tailing relative to the nearly 
+  identical, symmetric line shapes in NI2 and IA2, confirming that the observed broadening is intrinsic 
+  to the irradiated segment rather than an artifact of quadrant size or sampling.}
+  \label{fig:segmented_spectra}
+\end{figure}
+
+Collectively, the gain, energy resolution, and CTI measurements provide a consistent, quantitative picture of displacement-damage effects in the irradiated quadrant. The increase from $\sim$169~eV to $352$~eV FWHM in BI4 for the full-quadrant exposure corresponds to a $\sim$183~eV degradation for a laboratory displacement-damage dose of $1.6\times10^{8}~\mathrm{MeV\,g^{-1}}$. In the following section, we use this empirical broadening as a first-order calibration relating displacement-damage dose to energy-resolution degradation, allowing the AP9-predicted trapped-proton environment in low-Earth orbit to be mapped into an estimated end-of-mission FWHM.
+
+\subsection{Projected Mission Performance}
+\label{sec:radiation}
+
+Laboratory irradiation provides an empirical anchor for predicting detector performance in the LEO radiation environment. We compute the expected degradation by scaling the measured 217~MeV damage to the broad trapped-proton spectrum modeled by AP9. The analysis links the laboratory DDD to on-orbit exposure using the Non-Ionizing Energy Loss (NIEL) function for silicon. We scale the NIEL curve as $E^{-0.25}$ for proton energies $E < 217$~MeV, normalizing the curve to match the measured damage coefficient at the 217~MeV anchor point. This accounts for the increased lethality \je{(maybe another word?)} of lower-energy protons abundant in the South Atlantic Anomaly.
+
+The trapped-proton environment is simulated with AE9/AP9-IRENE (v1.58) using a Perturbed Mean scheme. Flux rates are established using representative orbital sampling, integrating proton energies from 10 MeV to 316 MeV to encompass the primary displacement damage range. A conservative design limit is obtained from 40 Monte Carlo-sampled Perturbed Mean scenarios by calculating the cumulative displacement damage dose for each scenario and selecting the 95th percentile of the resulting distribution. Two reference orbits are considered: an ISS-like mid-inclination orbit ($51.6^\circ$, 410~km) and a higher-radiation Sun-synchronous orbit (SSO; $97^\circ$, 550~km, 12{:}00 LTAN) due to reduced geomagnetic shielding.
+
+End-of-life energy resolution is projected using two accumulation models derived from the beam data. The linear model treats displacement damage as an additive contribution to the peak width, consistent with the linear scaling of CTI with proton fluence observed in p-channel CCDs~\cite{bebek:2002RadiationPchannel}. It is parameterized by the empirical damage coefficient:
+\begin{equation}
+    k_{\mathrm{DDD}} \equiv
+    \frac{\Delta \mathrm{FWHM}}{\Delta \mathrm{DDD}}
+    \approx 1.1\times10^{-6}\,
+    \mathrm{eV}\,(\mathrm{MeV\,g^{-1}})^{-1},
+    \label{eq:kddd}
+\end{equation}
+where $\Delta$FWHM is referenced to the pristine resolution (NI2). This coefficient provides a conservative calibration for projecting in-orbit degradation. A quadrature model assumes radiation-induced broadening adds as an independent variance term, representing the stochastic fluctuations associated with charge transfer~\cite{janesick2001scientific}:
+\begin{equation}
+    \mathrm{FWHM}_{\mathrm{quad}}(t) = \sqrt{\mathrm{FWHM}_0^2 + (k_{\mathrm{DDD}} \cdot \mathrm{DDD}(t))^2}.
+    \label{eq:fwhm_quad}
+\end{equation}
+The quadrature model reflects the physical summation of uncorrelated variance terms (e.g., Fano statistics, read noise, and trap-induced dispersion).
+
+DarkNESS operates at the silicon Fano limit ($\approx 170$~eV) and cannot spectrally resolve the putative 3.57~keV dark-matter signal from the coincident 3.51~keV K~\textsc{xviii} atomic line. Instead, the instrument detects the signal as a statistical flux excess above the modeled astrophysical baseline, distinguishing the dark-matter halo from hot-gas potassium emission via spatial modulation (on-halo vs.\ off-halo pointing). The primary engineering constraint is therefore minimizing the continuum background integrated within the signal energy bin.
+
+Under the worst-case SSO scenario (3-year duration), the conservative linear model predicts a broadening to 198~eV (Table~\ref{tab:leo_degradation}). This corresponds to a $\approx 17\%$ increase in bin width relative to the pristine detector. While this slightly increases the integrated background counts per bin, it does not catastrophically degrade the signal-to-noise ratio. The instrument's high grasp ($\sim 4.6$~cm$^2$\,sr) and exposure ($\sim 1$~Ms) provide sufficient statistical precision to resolve the residual flux excess despite this modest increase in background variance. The analysis confirms that the skipper-CCD architecture maintains the necessary spectral stability for a photometric detection strategy in the LEO radiation environment.
+
+\begin{table}[t]
+\centering
+\caption{Predicted spectral degradation (AP9 Perturbed Mean, 95\% Confidence)}
+\label{tab:leo_degradation}
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}ccccc}
+\toprule
+Orbit & Duration & $\Phi_{95}$ [p~cm$^{-2}$] & DDD$_{95}$ [MeV~g$^{-1}$] & FWHM$_{\mathrm{lin}}$ [eV] & FWHM$_{\mathrm{quad}}$ [eV] \\
+\midrule
+ISS ($51.6^\circ$) & 1 yr & $1.29\times 10^{9}$ & $3.78\times 10^{6}$ & 173.32 & 169.06 \\
+ISS ($51.6^\circ$) & 3 yr & $3.88\times 10^{9}$ & $1.13\times 10^{7}$ & 181.96 & 169.50 \\
+SSO ($97.0^\circ$) & 1 yr & $2.89\times 10^{9}$ & $8.58\times 10^{6}$ & 178.82 & 169.28 \\
+SSO ($97.0^\circ$) & 3 yr & $8.66\times 10^{9}$ & $2.57\times 10^{7}$ & 198.45 & 171.55 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\section{Conclusions and Future Work}
+\label{futurework}
+Future work will extend this X-ray characterization to DarkNESS flight-configured hardware now in fabrication. The flight focal plane is based on a four-sensor detector module that implements the DarkNESS optical filtering and mechanical package, and will be read out with the CubeSat version of the Low-Threshold Acquisition (LTA) electronics. These tests will provide a direct, mission-relevant benchmark of energy resolution, peak shape, and CTI under the clocking and bias conditions planned for on-orbit operation, which differ from those used in the present laboratory setup. A key limitation of the current study is the absence of paired, within-device pre- and post-irradiation measurements on the same CCD; the next campaign will use matched experimental controls by characterizing each flight-like sensor module before irradiation and repeating the same X-ray measurements after exposure to a mission-representative proton dose. In parallel, irradiation tests of the flight LTA electronics are planned to verify stable gain, noise, and timing margins under total ionizing dose and displacement damage. Together, these measurements will close the remaining qualification gap between the Oscura prototype sensors studied here and the integrated DarkNESS detector system intended for LEO operation.
+
+
+\section*{Acknowledgments}
+The authors are grateful for the support of the Heising-Simons Foundation under Grant No.~2023--4612. This work is supported by the Fermilab Laboratory Directed Research and Development (LDRD) program. Fermilab operates under U.S. Department of Energy (DOE) contract No. DE-AC02-07CH11359.
+
+\newpage
+\addcontentsline{toc}{section}{References}
+\bibliographystyle{JHEP}
+\bibliography{references/books, references/skipperCCD, references/darkmatter}
+
+\end{document}

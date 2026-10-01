@@ -293,7 +293,7 @@ Collectively, the gain, energy resolution, and CTI measurements provide a consis
 \subsection{\textcolor{blue}{Bounds on On-Orbit Energy Resolution}}
 \label{sec:radiation}
 
-\textcolor{blue}{Mission DDD is calculated by folding AP9 trapped-proton spectra with silicon proton NIEL values from Jun et al.~\cite{Jun_2003}, log--log interpolated across 10--316~MeV. The calculation is normalized to the laboratory DDD-to-fluence ratio at 217~MeV. This NIEL weighting gives lower-energy protons greater weight in the integrated dose. The AE9/AP9-IRENE (v1.58) perturbed-mean simulations use an ISS-like orbit (410~km, $51.6^\circ$) and an SSO (550~km, $97.0^\circ$, 12{:}00 LTAN). For each orbit, the 95th percentile of cumulative DDD across 40 scenarios defines the dose used to evaluate the mission energy-resolution bounds.}
+\textcolor{blue}{Mission DDD is calculated by folding AP9 trapped-proton spectra with silicon proton NIEL values from Jun et al.~\cite{Jun_2003}, log--log interpolated across 10--316~MeV. The calculation is normalized to the laboratory DDD-to-fluence ratio at 217~MeV. This NIEL weighting gives lower-energy protons greater weight in the integrated dose. The AE9/AP9-IRENE (v1.58) perturbed-mean simulations use an ISS-like orbit (410~km, $51.6^\circ$) and an SSO (550~km, $97.0^\circ$, 12{:}00 LTAN). For each orbit, the 95th percentile of cumulative DDD across 40 scenarios defines the dose used to evaluate the mission energy-resolution bounds in Table~\ref{tab:leo_degradation}.}
 
 \textcolor{blue}{Two empirical dose-scaling models define the adopted mission energy-resolution bounds. The linear model assumes that the excess fitted FWHM is proportional to DDD. The laboratory comparison gives the damage coefficient}
 \begin{equation}
@@ -321,21 +321,23 @@ Collectively, the gain, energy resolution, and CTI measurements provide a consis
 \textcolor{blue}{Both models reproduce the measured reference and laboratory widths. Their dose dependence between these endpoints remains assumed. Within this interval, the quadrature and linear models set the lower and upper FWHM bounds, respectively.}
 
 For the DarkNESS X-ray line search, the instrument detects the signal as a statistical flux excess above the modeled astrophysical background, distinguishing the dark matter halo from thermal emission via spatial modulation (on-halo vs.\ off-halo pointing). In this context, the energy resolution primarily determines the amount of continuum background included in the signal energy window, motivating constraints on radiation-induced spectral degradation.
-\textcolor{blue}{For the three-year SSO case, the adopted models give FWHM bounds of approximately 191--222~eV (Table~\ref{tab:leo_degradation}). The upper bound from the linear model is approximately 31\% above the 169~eV reference width.} \phx{A resolution-matched line-search window would therefore include more continuum background.} \textcolor{blue}{The resulting change in signal-to-noise ratio is not quantified by these energy-resolution bounds.} \phx{The measurements do not establish a dose-dependent relation between DDD and compact-grade retention, so GRE is not projected for the orbital scenarios.}
+\textcolor{blue}{For the three-year SSO case, the adopted models bound the FWHM between 191 and 222~eV. If the search window is scaled to the FWHM at fixed signal containment, this broader response requires a wider energy interval. A locally smooth continuum contributes more counts across that interval. The resulting background and signal-to-noise changes are not quantified here.}
+
+\phx{The measurements do not establish a dose-dependent relation between DDD and compact-grade retention, so GRE is not projected for the orbital scenarios.}
 
 \begin{table}[t]
 \centering
-\caption{\textcolor{blue}{Mission energy-resolution bounds under the adopted dose-scaling models, evaluated at the 95th percentile of DDD from 40 AP9 perturbed-mean scenarios.}}
+\caption{\textcolor{blue}{Mission energy-resolution bounds}}
 \label{tab:leo_degradation}
 \small
 \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}ccccc}
 \toprule
 Orbit & Duration & $\Phi_{95}$ [p~cm$^{-2}$] & DDD$_{95}$ [MeV~g$^{-1}$] & FWHM$_{\mathrm{lin}}$ [eV] & FWHM$_{\mathrm{quad}}$ [eV] \\
 \midrule
-ISS ($51.6^\circ$) & 1 yr & $1.29\times 10^{9}$ & \phx{$6.94\times 10^{6}$} & \phx{176.93} & \textcolor{blue}{169.53} \\
-ISS ($51.6^\circ$) & 3 yr & $3.88\times 10^{9}$ & \phx{$2.08\times 10^{7}$} & \phx{192.80} & \textcolor{blue}{173.71} \\
-SSO ($97.0^\circ$) & 1 yr & $2.89\times 10^{9}$ & \phx{$1.53\times 10^{7}$} & \phx{186.55} & \textcolor{blue}{171.57} \\
-SSO ($97.0^\circ$) & 3 yr & $8.66\times 10^{9}$ & \phx{$4.60\times 10^{7}$} & \phx{221.64} & \textcolor{blue}{190.92} \\
+ISS ($51.6^\circ$) & 1 yr & $1.29\times 10^{9}$ & \phx{$6.94\times 10^{6}$} & \textcolor{blue}{176.9} & \textcolor{blue}{169.5} \\
+ISS ($51.6^\circ$) & 3 yr & $3.88\times 10^{9}$ & \phx{$2.08\times 10^{7}$} & \textcolor{blue}{192.8} & \textcolor{blue}{173.7} \\
+SSO ($97.0^\circ$) & 1 yr & $2.89\times 10^{9}$ & \phx{$1.53\times 10^{7}$} & \textcolor{blue}{186.6} & \textcolor{blue}{171.6} \\
+SSO ($97.0^\circ$) & 3 yr & $8.66\times 10^{9}$ & \phx{$4.60\times 10^{7}$} & \textcolor{blue}{221.6} & \textcolor{blue}{190.9} \\
 \bottomrule
 \end{tabular*}
 \end{table}

@@ -163,3 +163,13 @@ the manuscript, replacement caption, and accompanying C-split definition edit
 were reverted at the user's request. The original figure formatting and prior
 caption are restored. Earlier calibration corrections remain in place.
 See output/figure2_selection/README.txt and selected_tile.json for the candidate.
+
+Figure 2 final presentation - 2026-10-08
+At the user's request, retain the original Figure 2 graphic as an illustration.
+Remove numerical event/split thresholds from its caption and add one blue
+sentence stating that morphology assignments are sensitive to both thresholds.
+The extraction methods retain event=12 sigma and split=2 sigma for the spectral
+event catalogues. The random-tile previews and favorites remain separate.
+No figure, catalogue, numerical result, or Table 3 entry was changed here.
+This presentation supersedes the earlier caption listing separate thresholds;
+the historical pixel-comparison and threshold-sensitivity audits remain intact.

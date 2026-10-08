@@ -88,12 +88,12 @@
   "new_source": "C:\\Users\\phial\\Documents\\Python\\analysis\\Xray2\\lib\\calibration.py",
   "pdf": {
     "path": "C:\\Users\\phial\\Documents\\Python\\Latex\\Xray-Skippers\\output\\pdf\\main-v10.pdf",
-    "sha256": "5511bbaa7db10e96a79d694c2edec0b4cdf6f527d9fd51948abccff465aa5143",
+    "sha256": "890d8a965c02d18b709a839a2b5776f8c3edbf3a9f0c414bbf8e9b4a7f6305b3",
     "pages": 14,
     "compiled": true,
     "undefined_references_or_citations": false,
     "overfull_boxes": false,
-    "visual_review": "Rebuilt after reverting the Figure 2 insertion and associated prose; original figure formatting and prior caption visually checked on rendered page 7."
+    "visual_review": "Rebuilt after caption-only edit; original Figure 2 and shortened caption with blue sensitivity sentence visually checked on rendered page 7, with no overlaps or clipping."
   },
   "threshold_provenance": {
     "spectral_method": "12 sigma event / 2 sigma split; corrected in blue",
@@ -105,7 +105,7 @@
       "production_cache_unchanged": true
     },
     "audit": "threshold_verification.json",
-    "morphology_figure": "Retained original illustration and documented its separate 9/3 caption; visible X-ray split mask verified at 3 sigma, seed not uniquely identifiable.",
+    "morphology_figure": "Original illustration retained byte-for-byte; caption omits numerical thresholds and states sensitivity to event/split thresholds in blue. The spectral methods specify 12/2.",
     "figure_audit": "morphology_figure_verification.json",
     "limitation": "Historical figure plotting source and cosmic classifier not located; no unique seed-threshold inference from bright tile."
   },
@@ -157,5 +157,14 @@
     "no_global_analysis_change": true,
     "adopted_in_manuscript": false,
     "insertion_reverted_at_user_request": true
+  },
+  "figure2_presentation": {
+    "original_graphic_retained": true,
+    "sha256": "5db7c423c89f7235a6ed4b2dbb36239a31eb974d532675e61329a2f9875b1ad1",
+    "caption_numeric_thresholds_removed": true,
+    "caption_threshold_sensitivity_blue": true,
+    "spectral_method_12_2_retained": true,
+    "user_selected_favorites": "output/random_tiles_12_2/favorites/selected.json",
+    "random_previews_adopted": false
   }
 }

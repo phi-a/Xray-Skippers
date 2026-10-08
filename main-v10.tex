@@ -241,7 +241,7 @@ The resulting curves, shown in Fig.~\ref{fig:transfer}, further support the inte
 
 Increased CTI in the irradiated quadrant also leads to a redistribution of event morphologies through grade morphing~\cite{Townsley_2002}. During charge transfer, radiation-induced traps capture and subsequently release charge, producing deferred charge that appears as trailing pixels. For the clocking times employed here, this trailing structure is predominantly aligned along the column direction, although different clocking schemes would alter the trailing morphology. As a result, compact X-ray events that would be classified as single- or few-pixel clusters in non-irradiated regions can be reclassified as C-split or extended clusters in the presence of elevated CTI. This effect is reflected in Table~\ref{tab:morphology}, which shows a substantial suppression of compact event grades and a corresponding increase in non-compact morphologies in \phx{B4} relative to both \phx{C2} and the on-chip reference quadrant \phx{B2}.
 
-\phx{Because event selection rejects extended clusters, grade morphing reduces the number of accepted X-ray events. The grade retention efficiency (GRE) is defined here as the mean number of compact events per image in a given quadrant divided by the corresponding mean for C2, the non-irradiated control quadrant. Compact events comprise the single-pixel, 2-split, and L-split grades listed in Table~\ref{tab:morphology}. In the 100-row data, GRE is 0.26 for B4 and 0.70 for B2. B4 therefore retains 38\% of the compact-event count measured in B2.}
+\phx{Because event selection rejects extended clusters, grade morphing reduces the number of accepted X-ray events. The grade retention efficiency (GRE) is defined here as the mean number of compact events per image in a given quadrant divided by the corresponding mean for C2, the non-irradiated control quadrant. Compact events comprise the single-pixel, 2-split, and L-split grades listed in Table~\ref{tab:morphology}. In the 100-row data, GRE is \textcolor{blue}{0.27} for B4 and 0.70 for B2. \textcolor{blue}{These ratios are calculated from the unrounded mean counts per image.} B4 therefore retains 38\% of the compact-event count measured in B2.}
 
 
 \begin{figure}[t]
@@ -258,7 +258,7 @@ Increased CTI in the irradiated quadrant also leads to a redistribution of event
 % ======================================================================
 \begin{table}[h]
 \centering
-\caption{Cluster Morphology Distribution.}
+\caption{Cluster Morphology Distribution. \textcolor{blue}{Entries are mean counts per image, rounded to the nearest integer, for 23 images in C2 and 18 images each in B2 and B4.}}
 \label{tab:morphology}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccc}
 \toprule
@@ -273,27 +273,26 @@ Increased CTI in the irradiated quadrant also leads to a redistribution of event
 \end{table}
 
 
-Figure~\ref{fig:segmented_spectra} presents the Mn--K$\alpha$ response for successive 100-row slices of the active area in \phx{B2} and \phx{B4}, with the gain fitted independently within each slice. In \phx{B2} the fitted gain is constant across the full transfer length (\textcolor{blue}{180.24--181.95}~ADU/e$^-$, a spread below 1\%) and the line shape remains symmetric. In \phx{B4} the fitted gain falls monotonically with transfer distance, from \textcolor{blue}{174.16}~ADU/e$^-$ in the first 100 rows to \textcolor{blue}{151.08}~ADU/e$^-$ in the last, and the line shape develops progressive low-energy tailing. Because a single amplifier serves every slice within a quadrant, a row-dependent response of this kind cannot originate in the amplifier itself; it is the signature of charge lost during transfer. The comparison therefore shows that the broadening seen in the full-quadrant data reflects intrinsic charge-transfer losses in the irradiated segment rather than a static gain offset or amplifier degradation.
+Figure~\ref{fig:segmented_spectra} presents the Mn--K$\alpha$ response for \textcolor{blue}{six successive 100-row segments spanning rows 0--600} of the active area in \phx{B2} and \phx{B4}, with the gain fitted independently within each segment. In \phx{B2} the fitted gain \textcolor{blue}{varies by less than 1\% over the plotted segments} (\textcolor{blue}{180.24--181.95}~ADU/e$^-$) and the line shape remains symmetric. In \phx{B4} the fitted gain falls monotonically with transfer distance, from \textcolor{blue}{174.16}~ADU/e$^-$ in the first segment to \textcolor{blue}{151.08}~ADU/e$^-$ in the \textcolor{blue}{500--600-row segment}, and the line shape develops progressive low-energy tailing. Because a single amplifier serves every segment within a quadrant, a row-dependent response of this kind cannot originate in the amplifier itself; it is the signature of charge lost during transfer. The comparison therefore shows that the broadening seen in the full-quadrant data reflects intrinsic charge-transfer losses in the irradiated segment rather than a static gain offset or amplifier degradation.
 
 \begin{figure}[t]
   \centering
   \includegraphics[width=\textwidth]{figures/XRAY-GAIN-segmentation1.png}
-  \caption{Uncalibrated Mn--K$\alpha$ pixel-value (ADU) distributions for vertically segmented, 100-row
+  \caption{Uncalibrated Mn--K$\alpha$ \textcolor{blue}{cluster-flux} (ADU) distributions for vertically segmented, 100-row
   subsets of (a)~\phx{B2} and (b)~\phx{B4}; legends give the gain fitted independently within each segment.
-  The \phx{B2} segments are mutually indistinguishable and symmetric, with a fitted gain constant to
-  better than 1\% across the full transfer length. The \phx{B4} segments shift progressively to lower
-  pixel values and develop enhanced low-energy tailing with increasing transfer distance, confirming
+  \textcolor{blue}{The B2 segments have similar, symmetric line shapes, with fitted gains spanning 180.24--181.95~ADU/e$^-$, a range below 1\% over rows 0--600.} The \phx{B4} segments shift progressively to lower
+  \textcolor{blue}{cluster fluxes} and develop enhanced low-energy tailing with increasing transfer distance, confirming
   that the observed broadening is intrinsic to the irradiated segment rather than an artifact of
   quadrant size or sampling.}
   \label{fig:segmented_spectra}
 \end{figure}
 
-Collectively, the gain, energy resolution, and CTI measurements provide a consistent, quantitative picture of displacement-damage effects in the irradiated quadrant. The increase from $\sim$169~eV to $352$~eV FWHM in \phx{B4} for the full-quadrant exposure corresponds to a $\sim$183~eV degradation for a laboratory displacement-damage dose of $1.6\times10^{8}\,\mathrm{MeV\,g^{-1}}$. 
+Collectively, the gain, energy resolution, and CTI measurements provide a consistent, quantitative picture of displacement-damage effects in the irradiated quadrant. \textcolor{blue}{The full-quadrant comparison between C2 (169~eV) and B4 (352~eV) gives a FWHM increase of approximately 183~eV} for a laboratory displacement-damage dose of $1.6\times10^{8}\,\mathrm{MeV\,g^{-1}}$.
 
 \subsection{\textcolor{blue}{Bounds on On-Orbit Energy Resolution}}
 \label{sec:radiation}
 
-\textcolor{blue}{To map the measured laboratory degradation to mission orbits, AP9 trapped-proton spectra are folded with silicon proton NIEL values from Jun et al.~\cite{Jun_2003} and uses log--log interpolated across 10--316~MeV. The calculation is normalized to the laboratory DDD-to-fluence ratio at 217~MeV. This NIEL weighting gives lower-energy protons greater weight in the integrated dose. The AE9/AP9-IRENE (v1.58) perturbed-mean simulations use an ISS-like orbit (410~km, $51.6^\circ$) and an SSO (550~km, $97.0^\circ$, 12{:}00 LTAN). For each orbit, the 95th percentile of cumulative DDD across 40 scenarios defines the dose used to evaluate the mission energy-resolution bounds in Table~\ref{tab:leo_degradation}.}
+\textcolor{blue}{To map the measured laboratory degradation to mission orbits, AP9 trapped-proton spectra are folded with silicon proton NIEL values from Jun et al.~\cite{Jun_2003}, interpolated in log--log space across 10--316~MeV. The calculation is normalized to the laboratory DDD-to-fluence ratio at 217~MeV. This NIEL weighting gives lower-energy protons greater weight in the integrated dose. The AE9/AP9-IRENE (v1.58) perturbed-mean simulations use an ISS-like orbit (410~km, $51.6^\circ$) and an SSO (550~km, $97.0^\circ$, 12{:}00 LTAN). For each orbit, the 95th percentile of cumulative DDD across 40 scenarios defines the dose used to evaluate the mission energy-resolution bounds in Table~\ref{tab:leo_degradation}.}
 
 \textcolor{blue}{Two empirical dose-scaling models define the adopted mission energy-resolution bounds. The linear model assumes that the excess fitted FWHM is proportional to DDD. The laboratory comparison gives the damage coefficient}
 \begin{equation}
@@ -318,11 +317,11 @@ Collectively, the gain, energy resolution, and CTI measurements provide a consis
 \endgroup
 \textcolor{blue}{The full-quadrant reference width, $\mathrm{FWHM}_0$, is 169~eV in C2. The irradiated width, $\mathrm{FWHM}_{\mathrm{lab}}$, is 352~eV in B4. The laboratory dose, $\mathrm{DDD}_{\mathrm{lab}}$, is $1.6\times10^{8}\,\mathrm{MeV\,g^{-1}}$.}
 
-\textcolor{blue}{Both models reproduce the measured reference and laboratory widths. Their dose dependence between these endpoints remains assumed. Within this interval, the quadrature and linear models set the lower and upper FWHM bounds, respectively.} \textcolor{blue}{For the three-year SSO case, the adopted models bound the FWHM between 191 and 222~eV (Table~\ref{tab:leo_degradation}). At fixed signal containment, the broader response requires a wider line-search window, which includes more counts from a locally smooth continuum.} \textcolor{blue}{The laboratory FWHM of 352~eV corresponds to a dose above that modeled for the mission. For the three-year SSO case, the adopted models bound the FWHM at 5.9~keV between 191 and 222~eV (Table~\ref{tab:leo_degradation}). These bounds correspond to a 13--31\% increase over the 169~eV reference width.}
+\textcolor{blue}{Both models reproduce the measured reference and laboratory widths. Their dose dependence between these endpoints remains assumed. Within this interval, the quadrature and linear models set the lower and upper FWHM bounds, respectively. The laboratory FWHM of 352~eV corresponds to a dose above that modeled for the mission. For the three-year SSO case, the adopted models bound the FWHM at 5.9~keV between 191 and 222~eV (Table~\ref{tab:leo_degradation}). These bounds correspond to a 13--31\% increase over the 169~eV reference width. At fixed signal containment, the broader response requires a wider line-search window, which includes more counts from a locally smooth continuum.}
 
 \begin{table}[t]
 \centering
-\caption{\textcolor{blue}{Mission energy-resolution bounds}}
+\caption{\textcolor{blue}{Mission energy-resolution bounds at 5.9~keV. The linear model uses $\mathrm{FWHM}_{\mathrm{lin}}=\mathrm{FWHM}_0+k_{\mathrm{DDD}}\,\mathrm{DDD}$. Both models use the 169 and 352~eV laboratory anchors, with unrounded model coefficients and AP9 doses; displayed doses are rounded.}}
 \label{tab:leo_degradation}
 \small
 \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}ccccc}

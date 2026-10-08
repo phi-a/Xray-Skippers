@@ -1,0 +1,254 @@
+{
+  "spectra": [
+    {
+      "dataset": "lotem01_r1300A2",
+      "sample": "C2",
+      "published_values": [
+        "205.77 \\pm 0.02",
+        "169 \\pm 1",
+        "585.1",
+        "248.1/111 (2.24)"
+      ],
+      "chi_square": 248.1465804419746,
+      "ndf": 111,
+      "separation_residual_FWHM": 0.05888981904867476,
+      "effective_noise_e": 3.7463154427356185,
+      "inferred_single_sample_noise_e": 11.84688963250666
+    },
+    {
+      "dataset": "I002_r1300A2",
+      "sample": "B2",
+      "published_values": [
+        "179.98 \\pm 0.04",
+        "197 \\pm 2",
+        "583.7",
+        "152.6/88 (1.73)"
+      ],
+      "chi_square": 152.57457542009925,
+      "ndf": 88,
+      "separation_residual_FWHM": 0.057627590195627534,
+      "effective_noise_e": 3.4373557737589064,
+      "inferred_single_sample_noise_e": 10.869873373408584
+    },
+    {
+      "dataset": "I002_r1300A4",
+      "sample": "B4",
+      "published_values": [
+        "173.46 \\pm 0.14",
+        "352 \\pm 9",
+        "622.9",
+        "178.9/131 (1.37)"
+      ],
+      "chi_square": 178.87351660372548,
+      "ndf": 131,
+      "separation_residual_FWHM": 0.07924058892558972,
+      "effective_noise_e": 4.7009323698283545,
+      "inferred_single_sample_noise_e": 14.865653415070604
+    },
+    {
+      "dataset": "lotem01_r100A2",
+      "sample": "C2",
+      "published_values": [
+        "206.21 \\pm 0.04",
+        "167 \\pm 2",
+        "587.7",
+        "99.8/92 (1.08)"
+      ],
+      "chi_square": 99.77696169480161,
+      "ndf": 92,
+      "separation_residual_FWHM": 0.04372333551151623,
+      "effective_noise_e": 3.7630954627126907,
+      "inferred_single_sample_noise_e": 11.899952714817333
+    },
+    {
+      "dataset": "I002_r100A2",
+      "sample": "B2",
+      "published_values": [
+        "180.93 \\pm 0.06",
+        "181 \\pm 3",
+        "579.0",
+        "100.4/92 (1.09)"
+      ],
+      "chi_square": 100.42867104411314,
+      "ndf": 92,
+      "separation_residual_FWHM": 0.08841843156120946,
+      "effective_noise_e": 3.419557507164894,
+      "inferred_single_sample_noise_e": 10.813590312568618
+    },
+    {
+      "dataset": "I002_r100A4",
+      "sample": "B4",
+      "published_values": [
+        "175.17 \\pm 0.14",
+        "250 \\pm 9",
+        "600.7",
+        "95.8/99 (0.97)"
+      ],
+      "chi_square": 95.75234840188526,
+      "ndf": 99,
+      "separation_residual_FWHM": 0.02270151488971319,
+      "effective_noise_e": 4.649532673854844,
+      "inferred_single_sample_noise_e": 14.703113304754124
+    }
+  ],
+  "morphology": [
+    {
+      "sample": "C2",
+      "images": 23,
+      "total_counts": [
+        660,
+        1325,
+        1572,
+        372,
+        3215
+      ],
+      "mean_counts": [
+        28.695652173913043,
+        57.608695652173914,
+        68.34782608695652,
+        16.17391304347826,
+        139.7826086956522
+      ],
+      "compact_mean": 154.65217391304347
+    },
+    {
+      "sample": "B2",
+      "images": 18,
+      "total_counts": [
+        365,
+        711,
+        883,
+        357,
+        2806
+      ],
+      "mean_counts": [
+        20.27777777777778,
+        39.5,
+        49.05555555555556,
+        19.833333333333332,
+        155.88888888888889
+      ],
+      "compact_mean": 108.83333333333334
+    },
+    {
+      "sample": "B4",
+      "images": 18,
+      "total_counts": [
+        22,
+        198,
+        525,
+        49,
+        3479
+      ],
+      "mean_counts": [
+        1.2222222222222223,
+        11.0,
+        29.166666666666668,
+        2.7222222222222223,
+        193.27777777777777
+      ],
+      "compact_mean": 41.38888888888889
+    }
+  ],
+  "GRE": {
+    "C2": 1.0,
+    "B2": 0.7037297347952395,
+    "B4": 0.26762565207884303
+  },
+  "B4_over_B2": 0.38029606942317506,
+  "segment_gain_range": {
+    "B2": [
+      180.80303289343286,
+      180.23899927777353,
+      180.59526804730797,
+      181.1362098226659,
+      181.7678092646182,
+      181.94843554011783
+    ],
+    "B4": [
+      174.15708802928717,
+      169.79026000746995,
+      166.04990992129535,
+      160.41514655628978,
+      156.80187797393856,
+      151.08206490586258
+    ]
+  },
+  "B2_segment_gain_spread_percent": 0.9484275152403709,
+  "k_linear": 1.14375e-06,
+  "k_quadrature": 1.9298538642861018e-06,
+  "orbit": [
+    {
+      "orbit": "ISS",
+      "years": 1,
+      "displayed_dose": 6940000.0,
+      "from_displayed_dose": [
+        176.937625,
+        169.52987178181718
+      ],
+      "published_FWHM": [
+        176.9,
+        169.5
+      ]
+    },
+    {
+      "orbit": "ISS",
+      "years": 3,
+      "displayed_dose": 20800000.0,
+      "from_displayed_dose": [
+        192.79,
+        173.70174639306308
+      ],
+      "published_FWHM": [
+        192.8,
+        173.7
+      ]
+    },
+    {
+      "orbit": "SSO",
+      "years": 1,
+      "displayed_dose": 15300000.0,
+      "from_displayed_dose": [
+        186.499375,
+        171.55998892401857
+      ],
+      "published_FWHM": [
+        186.6,
+        171.6
+      ]
+    },
+    {
+      "orbit": "SSO",
+      "years": 3,
+      "displayed_dose": 46000000.0,
+      "from_displayed_dose": [
+        221.6125,
+        190.89707919124902
+      ],
+      "published_FWHM": [
+        221.6,
+        190.9
+      ]
+    }
+  ],
+  "equivalent_years": {
+    "ISS": 23.054755043227665,
+    "SSO": 10.457516339869281
+  },
+  "lab_over_three_year_dose": {
+    "ISS": 7.6923076923076925,
+    "SSO": 3.4782608695652173
+  },
+  "figure_hashes": {
+    "figures/XRAY-radiation-configuration1.png": "4a6eaa0f78504dc114227e6d6062753bebaff8b1b19e09a8a683d273f9305dd1",
+    "figures/XRAY-morpholoy1.png": "5db7c423c89f7235a6ed4b2dbb36239a31eb974d532675e61329a2f9875b1ad1",
+    "figures/XRAY-histogram1.png": "8c49aa0502f3b98c42f2f148a36d84105cbd38eb1f2c95ab54047a9565faeab2",
+    "figures/XRAY-yTransfer-vs-PixelValue.png": "dc99e034d114f1baa52c786567a474c9ef57167f2a6c739ba689ef8bc1392fc9",
+    "figures/XRAY-GAIN-segmentation1.png": "0e01be49a9e23a14b3b4998afc7cc6a0be1d4cb22e3efe02cc95b12c79e723cc"
+  },
+  "limitations": [
+    "CTI legend values checked visually, not independently refitted.",
+    "Segment-cache historical preprocessing remains unresolved.",
+    "AP9 outputs compared with saved calculation; orbit simulations not rerun."
+  ]
+}

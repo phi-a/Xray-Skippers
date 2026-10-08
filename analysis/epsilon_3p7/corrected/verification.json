@@ -1,0 +1,68 @@
+{
+  "epsilon_old": 3.65,
+  "epsilon_new": 3.7,
+  "reference_charge_old": 1615.068493150685,
+  "reference_charge_new": 1593.2432432432431,
+  "gain_multiplier": 1.0136986301369864,
+  "checks": [
+    {
+      "dataset": "lotem01_r1300A2",
+      "histogram_unchanged": true,
+      "calibrated_energy_unchanged": true,
+      "fwhm_and_uncertainty_unchanged": true,
+      "chisq_recomputed": 248.1465804419746,
+      "ndf": 111,
+      "corrected_sha256": "77917e9b6735b8baf4540c49ded41d7d3604b93824eff1a109e4961d653cf3d8"
+    },
+    {
+      "dataset": "I002_r1300A2",
+      "histogram_unchanged": true,
+      "calibrated_energy_unchanged": true,
+      "fwhm_and_uncertainty_unchanged": true,
+      "chisq_recomputed": 152.57457542009925,
+      "ndf": 88,
+      "corrected_sha256": "0066db277c94fde49e6e932d9a448a9d98205e0353b32e2d5ec6f4ce104a2726"
+    },
+    {
+      "dataset": "I002_r1300A4",
+      "histogram_unchanged": true,
+      "calibrated_energy_unchanged": true,
+      "fwhm_and_uncertainty_unchanged": true,
+      "chisq_recomputed": 178.87351660372548,
+      "ndf": 131,
+      "corrected_sha256": "b8297bd35d0b988fff63b78612ca5ff9341f4d946fec6f43938875ef4d65a7a7"
+    },
+    {
+      "dataset": "lotem01_r100A2",
+      "histogram_unchanged": true,
+      "calibrated_energy_unchanged": true,
+      "fwhm_and_uncertainty_unchanged": true,
+      "chisq_recomputed": 99.77696169480163,
+      "ndf": 92,
+      "corrected_sha256": "b9c3b5edce1961cf6b079afa3e9dfa904601a02c43de717375d1791aaf8d9afd"
+    },
+    {
+      "dataset": "I002_r100A2",
+      "histogram_unchanged": true,
+      "calibrated_energy_unchanged": true,
+      "fwhm_and_uncertainty_unchanged": true,
+      "chisq_recomputed": 100.42867104411314,
+      "ndf": 92,
+      "corrected_sha256": "568addcca96d5bc398ea311bd3ea5541fce61452df40c99d32b2c2bd270d24f1"
+    },
+    {
+      "dataset": "I002_r100A4",
+      "histogram_unchanged": true,
+      "calibrated_energy_unchanged": true,
+      "fwhm_and_uncertainty_unchanged": true,
+      "chisq_recomputed": 95.75234840188526,
+      "ndf": 99,
+      "corrected_sha256": "82933b75dbd8a0b675fcaa6bbb3e1e5c703df808320c1363b9bc3fa13b07a8ab"
+    }
+  ],
+  "segments_reproduce_original_legends": true,
+  "segment_selection": "1e5 <= flux <= 5e5; 8 <= x <= 537; lo <= y <= hi; all cached grades; original inclusive row cuts retained",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "numpy": "2.3.0",
+  "matplotlib": "3.10.3"
+}

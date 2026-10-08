@@ -1,0 +1,998 @@
+{
+  "description": "Read-only provenance check of the manuscript's 100-row morphology Table 3.\n\nRe-extract original raw frames in memory, compare every cached event field,\napply the original morphology cuts, and verify all rounded manuscript entries.\nWrites only the audit JSON; does not replace any raw data or production cache.\n",
+  "date": "2026-10-08",
+  "datasets": [
+    {
+      "dataset": "lotem01_r100A2",
+      "sample": "C2",
+      "event_sigma": 12,
+      "split_sigma": 2,
+      "archived_notebook": "C:\\Users\\phial\\Documents\\Python\\analysis\\Xray2\\archive\\epsilon_3p65_20261008\\analysis_lotem01_r100A2.ipynb",
+      "notebook_sha256": "a4e255d94194dbf64bc337ea7e17524bdd66be5aa2cca9483e588d21bd92b70e",
+      "saved_output_reports_12_2": true,
+      "cache_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\processed\\lotem01_r100A2_dataset.npz",
+      "cache_sha256": "669df80124c507c384d889617559e867cf1ba06223991ad9bd0108faf87d1d2b",
+      "cache_unchanged": true,
+      "frames": [
+        {
+          "frame": 6,
+          "events": 347,
+          "raw_12_2_events": 345,
+          "all_fields_exact": false,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_6.fz",
+          "raw_sha256": "96a5bf7d0827982631aa4d3725792e5504dceab9696309cf98e5d3c092504069",
+          "mismatch_detail": {
+            "cache_only_events_excluding_detection_id": 2,
+            "raw_only_events_excluding_detection_id": 0,
+            "extra_cache_events_passing_table_cuts": 0,
+            "extra_cache_events": [
+              {
+                "x": 139.37477096244797,
+                "y": 1.4866586367721422,
+                "flux_adu": 42786.890625,
+                "peak_sigma": 11.475880891688202
+              },
+              {
+                "x": 222.5478919111396,
+                "y": 99.00000339747538,
+                "flux_adu": 14228.166015625,
+                "peak_sigma": 10.139545453476183
+              }
+            ],
+            "control_event9_split2_matches_cache_all_fields": true
+          }
+        },
+        {
+          "frame": 10,
+          "events": 370,
+          "raw_12_2_events": 370,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_10.fz",
+          "raw_sha256": "24cbdd6a86ba60e356cd68cf74c777c89e6f78f6f270ee6e1f29deca780128f0",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 14,
+          "events": 345,
+          "raw_12_2_events": 343,
+          "all_fields_exact": false,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_14.fz",
+          "raw_sha256": "8af13a2abfe8759ba6d9ec146217f21519f2cfefeb3f9d56e460b26014850b09",
+          "mismatch_detail": {
+            "cache_only_events_excluding_detection_id": 2,
+            "raw_only_events_excluding_detection_id": 0,
+            "extra_cache_events_passing_table_cuts": 0,
+            "extra_cache_events": [
+              {
+                "x": 382.4027156122738,
+                "y": 0.0,
+                "flux_adu": 23086.666015625,
+                "peak_sigma": 11.22871191146033
+              },
+              {
+                "x": 421.0000105656927,
+                "y": 0.8648148228085649,
+                "flux_adu": 19456.02734375,
+                "peak_sigma": 9.9035758625244
+              }
+            ],
+            "control_event9_split2_matches_cache_all_fields": true
+          }
+        },
+        {
+          "frame": 18,
+          "events": 328,
+          "raw_12_2_events": 328,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_18.fz",
+          "raw_sha256": "bf314709cf2cf6af62072e8bd7fe1117792980580a060bd5fc4efba46e1531ed",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 22,
+          "events": 340,
+          "raw_12_2_events": 340,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_22.fz",
+          "raw_sha256": "33fe5daa53211754922ac302f52ed465b0c910fec0761f8c2e1ce1666851b0fe",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 26,
+          "events": 347,
+          "raw_12_2_events": 346,
+          "all_fields_exact": false,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_26.fz",
+          "raw_sha256": "e30a8da3a5e861cdcdcfb0e2ff18a593d6f0429916bdb984d7f876b411c9c0db",
+          "mismatch_detail": {
+            "cache_only_events_excluding_detection_id": 1,
+            "raw_only_events_excluding_detection_id": 0,
+            "extra_cache_events_passing_table_cuts": 0,
+            "extra_cache_events": [
+              {
+                "x": 393.57441278337603,
+                "y": 0.7813365152326399,
+                "flux_adu": 35398.390625,
+                "peak_sigma": 11.548964877966435
+              }
+            ],
+            "control_event9_split2_matches_cache_all_fields": true
+          }
+        },
+        {
+          "frame": 30,
+          "events": 345,
+          "raw_12_2_events": 345,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_30.fz",
+          "raw_sha256": "5e6d27ee5a2a9e479eff18cdc5d05624b918a292d3e5c31c9052c765bd040481",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 34,
+          "events": 346,
+          "raw_12_2_events": 345,
+          "all_fields_exact": false,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_34.fz",
+          "raw_sha256": "3922b5d6b81130c7130a1d5e8810c564d667626e40fc89c4a5a3aab97a6c2f08",
+          "mismatch_detail": {
+            "cache_only_events_excluding_detection_id": 1,
+            "raw_only_events_excluding_detection_id": 0,
+            "extra_cache_events_passing_table_cuts": 0,
+            "extra_cache_events": [
+              {
+                "x": 53.0031211704165,
+                "y": 5.658007368645442,
+                "flux_adu": 46901.7734375,
+                "peak_sigma": 11.125430618037562
+              }
+            ],
+            "control_event9_split2_matches_cache_all_fields": true
+          }
+        },
+        {
+          "frame": 38,
+          "events": 322,
+          "raw_12_2_events": 322,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_38.fz",
+          "raw_sha256": "4aec2f2edfb4f250386a671dedf7daefb08b45f5bc1d3d4b55cf3465aa646e85",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 42,
+          "events": 357,
+          "raw_12_2_events": 357,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_42.fz",
+          "raw_sha256": "a212ada8afe159d8ea908d5e06c8281d54d7407330528e65786942647fb0ffba",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 46,
+          "events": 339,
+          "raw_12_2_events": 339,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_46.fz",
+          "raw_sha256": "166eee0b081fabe2048df8e0eee5e2bd021666c9c860f9a44edfb1606d0eb731",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 50,
+          "events": 319,
+          "raw_12_2_events": 317,
+          "all_fields_exact": false,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_50.fz",
+          "raw_sha256": "083b7ff8fa3d2899cb19ab564636bb185edf08b508f0e9be6632d9deaa898a17",
+          "mismatch_detail": {
+            "cache_only_events_excluding_detection_id": 2,
+            "raw_only_events_excluding_detection_id": 0,
+            "extra_cache_events_passing_table_cuts": 0,
+            "extra_cache_events": [
+              {
+                "x": 76.99999887193873,
+                "y": 1.0011801132350828,
+                "flux_adu": 16664.72265625,
+                "peak_sigma": 9.464628610178272
+              },
+              {
+                "x": 138.44268548928974,
+                "y": 8.898817753811034,
+                "flux_adu": 32782.33203125,
+                "peak_sigma": 10.471825666516214
+              }
+            ],
+            "control_event9_split2_matches_cache_all_fields": true
+          }
+        },
+        {
+          "frame": 54,
+          "events": 374,
+          "raw_12_2_events": 373,
+          "all_fields_exact": false,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_54.fz",
+          "raw_sha256": "e2454fd4e62587eeb1565baa1a99bf05332f17f9b39a3de84c0164c4c483dbba",
+          "mismatch_detail": {
+            "cache_only_events_excluding_detection_id": 1,
+            "raw_only_events_excluding_detection_id": 0,
+            "extra_cache_events_passing_table_cuts": 0,
+            "extra_cache_events": [
+              {
+                "x": 482.29294759317196,
+                "y": 0.0,
+                "flux_adu": 11447.25,
+                "peak_sigma": 10.399571206410261
+              }
+            ],
+            "control_event9_split2_matches_cache_all_fields": true
+          }
+        },
+        {
+          "frame": 58,
+          "events": 352,
+          "raw_12_2_events": 351,
+          "all_fields_exact": false,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_58.fz",
+          "raw_sha256": "1fc9a29033503e9d5838e2fd91785b00d874516c0e5339b5af4bdc2bbaa6a520",
+          "mismatch_detail": {
+            "cache_only_events_excluding_detection_id": 1,
+            "raw_only_events_excluding_detection_id": 0,
+            "extra_cache_events_passing_table_cuts": 0,
+            "extra_cache_events": [
+              {
+                "x": 238.0,
+                "y": 1.8661187803678319,
+                "flux_adu": 27064.0,
+                "peak_sigma": 11.0605958576758
+              }
+            ],
+            "control_event9_split2_matches_cache_all_fields": true
+          }
+        },
+        {
+          "frame": 62,
+          "events": 339,
+          "raw_12_2_events": 339,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_62.fz",
+          "raw_sha256": "a558579f1e96cdcbf1c4730a15a4e9de438a9a9f2c784fe29e97f0e2142bd8bb",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 66,
+          "events": 352,
+          "raw_12_2_events": 351,
+          "all_fields_exact": false,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_66.fz",
+          "raw_sha256": "8df1fb648b3d696405a779580afe10d38e2e202aea004d5b0aa9246ed3e19381",
+          "mismatch_detail": {
+            "cache_only_events_excluding_detection_id": 1,
+            "raw_only_events_excluding_detection_id": 0,
+            "extra_cache_events_passing_table_cuts": 0,
+            "extra_cache_events": [
+              {
+                "x": 280.58307086949736,
+                "y": 0.2709784258334615,
+                "flux_adu": 82896.0,
+                "peak_sigma": 9.385531493984871
+              }
+            ],
+            "control_event9_split2_matches_cache_all_fields": true
+          }
+        },
+        {
+          "frame": 70,
+          "events": 347,
+          "raw_12_2_events": 347,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_70.fz",
+          "raw_sha256": "1f952a136a525ba568ef98aa9d8fb217af3edd2780e755d4b8869db31d86fc6a",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 74,
+          "events": 349,
+          "raw_12_2_events": 349,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_74.fz",
+          "raw_sha256": "bf802327adc49445447752c9299cf468a7494069436b54de0e44e24dd37a0be2",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 78,
+          "events": 348,
+          "raw_12_2_events": 348,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_78.fz",
+          "raw_sha256": "254c42a44ad0d5d4b02c6c0935618e96bb6b30a3fdb08a94fc8eb6bf653ed715",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 82,
+          "events": 338,
+          "raw_12_2_events": 337,
+          "all_fields_exact": false,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_82.fz",
+          "raw_sha256": "872bcc3a915b6977d3afeeeceb382ba9b30dff5c5a49689f2274eb655df91a40",
+          "mismatch_detail": {
+            "cache_only_events_excluding_detection_id": 1,
+            "raw_only_events_excluding_detection_id": 0,
+            "extra_cache_events_passing_table_cuts": 0,
+            "extra_cache_events": [
+              {
+                "x": 245.9352201363724,
+                "y": 3.3847978930424967,
+                "flux_adu": 67112.0078125,
+                "peak_sigma": 9.976764434541762
+              }
+            ],
+            "control_event9_split2_matches_cache_all_fields": true
+          }
+        },
+        {
+          "frame": 86,
+          "events": 325,
+          "raw_12_2_events": 324,
+          "all_fields_exact": false,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_86.fz",
+          "raw_sha256": "aaed9856c2a7bd0ea74fab38fdf3e416b10adcb7e41e6f987bd8bba873578dc0",
+          "mismatch_detail": {
+            "cache_only_events_excluding_detection_id": 1,
+            "raw_only_events_excluding_detection_id": 0,
+            "extra_cache_events_passing_table_cuts": 0,
+            "extra_cache_events": [
+              {
+                "x": 265.9999946000536,
+                "y": 1.6612633706530533,
+                "flux_adu": 24052.611328125,
+                "peak_sigma": 9.904869099240363
+              }
+            ],
+            "control_event9_split2_matches_cache_all_fields": true
+          }
+        },
+        {
+          "frame": 90,
+          "events": 363,
+          "raw_12_2_events": 363,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_90.fz",
+          "raw_sha256": "9cd623158873055dc8dc0d8ededbef33d193d7477769ad51b9e76c2da34e456e",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 94,
+          "events": 326,
+          "raw_12_2_events": 325,
+          "all_fields_exact": false,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\dark_20m_100_rows_94.fz",
+          "raw_sha256": "43b2c40d2f1b83c382067343666342306a0c355255d83eb6313da472f378cbe4",
+          "mismatch_detail": {
+            "cache_only_events_excluding_detection_id": 1,
+            "raw_only_events_excluding_detection_id": 0,
+            "extra_cache_events_passing_table_cuts": 0,
+            "extra_cache_events": [
+              {
+                "x": 209.99998624924726,
+                "y": 0.9671895252894416,
+                "flux_adu": 18642.4453125,
+                "peak_sigma": 10.871176439471133
+              }
+            ],
+            "control_event9_split2_matches_cache_all_fields": true
+          }
+        }
+      ],
+      "n_frames": 23,
+      "cached_events": 7918,
+      "all_raw_frames_exact": false,
+      "raw_12_2_total_events": 7904,
+      "raw_12_2_counts_by_grade": {
+        "morph_single": 660,
+        "morph_2split": 1325,
+        "morph_Lsplit": 1572,
+        "morph_Csplit": 372,
+        "morph_extended": 3215
+      },
+      "raw_12_2_counts_match_csv": true,
+      "raw_12_2_rounded_mean_per_image": [
+        29,
+        58,
+        68,
+        16,
+        140
+      ],
+      "raw_12_2_table_matches": true,
+      "morphology_cuts": {
+        "flux_min": 100000.0,
+        "flux_max": 500000.0,
+        "x_min": 8,
+        "x_max": 537,
+        "y_min": 0,
+        "y_max": 639,
+        "grade_filter": [
+          "single",
+          "2-split",
+          "L-split",
+          "C-split",
+          "extended"
+        ]
+      },
+      "counts_by_grade": {
+        "morph_single": 660,
+        "morph_2split": 1325,
+        "morph_Lsplit": 1572,
+        "morph_Csplit": 372,
+        "morph_extended": 3215
+      },
+      "csv_counts_match": true,
+      "csv_frame_count_matches": true,
+      "mean_per_image": [
+        28.695652173913043,
+        57.608695652173914,
+        68.34782608695652,
+        16.17391304347826,
+        139.7826086956522
+      ],
+      "rounded_mean_per_image": [
+        29,
+        58,
+        68,
+        16,
+        140
+      ],
+      "manuscript_values": [
+        29,
+        58,
+        68,
+        16,
+        140
+      ],
+      "table_matches": true
+    },
+    {
+      "dataset": "I002_r100A2",
+      "sample": "B2",
+      "event_sigma": 12,
+      "split_sigma": 2,
+      "archived_notebook": "C:\\Users\\phial\\Documents\\Python\\analysis\\Xray2\\archive\\epsilon_3p65_20261008\\analysis_I002_r100A2.ipynb",
+      "notebook_sha256": "59bd85a185d97bfd5ef628275b278a78d35475339b4dccbccba38c96a04582be",
+      "saved_output_reports_12_2": true,
+      "cache_path": "G:\\My Drive\\DarkNESS\\data\\I002\\processed\\I002_r100A2_dataset.npz",
+      "cache_sha256": "25f87c32210d89dcb2b3009cfcd3f656194ba3f630ea38668e0c678f1f3b348d",
+      "cache_unchanged": true,
+      "frames": [
+        {
+          "frame": 3,
+          "events": 282,
+          "raw_12_2_events": 282,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_3.fz",
+          "raw_sha256": "ed3ce0023836af56397c15a6c3082b403f74b1aceac5c6d002739806294a785b",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 7,
+          "events": 317,
+          "raw_12_2_events": 317,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_7.fz",
+          "raw_sha256": "42a3be7e41bc03435b0943b96138a73db9c033d0bf2d7c13d26b2c2e0eedd0d0",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 11,
+          "events": 321,
+          "raw_12_2_events": 321,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_11.fz",
+          "raw_sha256": "0fcaa230549405d4e51cdeb704a9936da5f03e0f94837d316f002fad7c72f9c9",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 15,
+          "events": 294,
+          "raw_12_2_events": 294,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_15.fz",
+          "raw_sha256": "97bdb099d3bc9701c5b69e9e3dbdc29223578e9d4384ee3d638e314189094829",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 19,
+          "events": 325,
+          "raw_12_2_events": 325,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_19.fz",
+          "raw_sha256": "567d2fa16c5d1ec21203bb98cb815d9fa9c946aadf1f22be483f90777df68fa7",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 23,
+          "events": 341,
+          "raw_12_2_events": 341,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_23.fz",
+          "raw_sha256": "8f1a65f9214d0fba8a0e164187d7d15063d46c0aa8811fe7b29c7d92a79bf202",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 27,
+          "events": 271,
+          "raw_12_2_events": 271,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_27.fz",
+          "raw_sha256": "8e47fcc627e27e47f3f634ec2fd633c7d11b43afdec10b63432f167c452b7df9",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 31,
+          "events": 331,
+          "raw_12_2_events": 331,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_31.fz",
+          "raw_sha256": "0ddfcfe9413ecc792136da1f6c1a20e6c25653423aa8c49a9a540a22ef47a06d",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 35,
+          "events": 353,
+          "raw_12_2_events": 353,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_35.fz",
+          "raw_sha256": "ad5517378edda3ef9e16c96a7f5eee6384e28c0beba7dd64b90905dd8f3c5c96",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 39,
+          "events": 323,
+          "raw_12_2_events": 323,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_39.fz",
+          "raw_sha256": "9dc46c35fef2fff984e85d591f0c8913c626c1969b48c724e2629d038f5bc152",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 43,
+          "events": 284,
+          "raw_12_2_events": 284,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_43.fz",
+          "raw_sha256": "8725b2f6a36e092aeecd8ce72c0bc393d94c673eedfce9d1a3eb541c7643d876",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 47,
+          "events": 311,
+          "raw_12_2_events": 311,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_47.fz",
+          "raw_sha256": "1f218ca288909a5d0e0ec05454eafb653bba4e5b5ad4ed439eac40549c16d22f",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 51,
+          "events": 337,
+          "raw_12_2_events": 337,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_51.fz",
+          "raw_sha256": "082827cb905eda6979f4f6f6be61c5b8c395eae91425cfeea7d772ffaa0f4ba4",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 55,
+          "events": 318,
+          "raw_12_2_events": 318,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_55.fz",
+          "raw_sha256": "48e61edc554b1429f98f5d43b0bc395d5f7af67a065164110dec9e973babe22a",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 59,
+          "events": 315,
+          "raw_12_2_events": 315,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_59.fz",
+          "raw_sha256": "21915f86756e15c35c78383f8305ca71576b3f2553e941a961dae40f3a8e1ca6",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 63,
+          "events": 313,
+          "raw_12_2_events": 313,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_63.fz",
+          "raw_sha256": "aadd00c3866460d79b32e74bd7eca6304a3f5433a769fbb2a85836f71a74d2fb",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 67,
+          "events": 335,
+          "raw_12_2_events": 335,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_67.fz",
+          "raw_sha256": "3b6d0afbaddee8ce1d48fa1b05cc3e72e662ec1c03dbd2d7c6df203087e92b9e",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 71,
+          "events": 325,
+          "raw_12_2_events": 325,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_71.fz",
+          "raw_sha256": "10d2eca38b2e0f338e06d3a69aab1ece8fdd32034e8f2526438e5f750605dda2",
+          "mismatch_detail": {}
+        }
+      ],
+      "n_frames": 18,
+      "cached_events": 5696,
+      "all_raw_frames_exact": true,
+      "raw_12_2_total_events": 5696,
+      "raw_12_2_counts_by_grade": {
+        "morph_single": 365,
+        "morph_2split": 711,
+        "morph_Lsplit": 883,
+        "morph_Csplit": 357,
+        "morph_extended": 2806
+      },
+      "raw_12_2_counts_match_csv": true,
+      "raw_12_2_rounded_mean_per_image": [
+        20,
+        40,
+        49,
+        20,
+        156
+      ],
+      "raw_12_2_table_matches": true,
+      "morphology_cuts": {
+        "flux_min": 100000.0,
+        "flux_max": 500000.0,
+        "x_min": 8,
+        "x_max": 537,
+        "y_min": 0,
+        "y_max": 639,
+        "grade_filter": [
+          "single",
+          "2-split",
+          "L-split",
+          "C-split",
+          "extended"
+        ]
+      },
+      "counts_by_grade": {
+        "morph_single": 365,
+        "morph_2split": 711,
+        "morph_Lsplit": 883,
+        "morph_Csplit": 357,
+        "morph_extended": 2806
+      },
+      "csv_counts_match": true,
+      "csv_frame_count_matches": true,
+      "mean_per_image": [
+        20.27777777777778,
+        39.5,
+        49.05555555555556,
+        19.833333333333332,
+        155.88888888888889
+      ],
+      "rounded_mean_per_image": [
+        20,
+        40,
+        49,
+        20,
+        156
+      ],
+      "manuscript_values": [
+        20,
+        40,
+        49,
+        20,
+        156
+      ],
+      "table_matches": true
+    },
+    {
+      "dataset": "I002_r100A4",
+      "sample": "B4",
+      "event_sigma": 12,
+      "split_sigma": 2,
+      "archived_notebook": "C:\\Users\\phial\\Documents\\Python\\analysis\\Xray2\\archive\\epsilon_3p65_20261008\\analysis_I002_r100A4.ipynb",
+      "notebook_sha256": "5fbaf27d4762486a5fb038af0affc05abf30fea9425bcb1ec3573df75ff1030c",
+      "saved_output_reports_12_2": true,
+      "cache_path": "G:\\My Drive\\DarkNESS\\data\\I002\\processed\\I002_r100A4_dataset.npz",
+      "cache_sha256": "bff5c61dbd8fb9036de6065e1592c961f0894d1391eb00749ab1cbfc8716b056",
+      "cache_unchanged": true,
+      "frames": [
+        {
+          "frame": 3,
+          "events": 297,
+          "raw_12_2_events": 297,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_3.fz",
+          "raw_sha256": "ed3ce0023836af56397c15a6c3082b403f74b1aceac5c6d002739806294a785b",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 7,
+          "events": 256,
+          "raw_12_2_events": 256,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_7.fz",
+          "raw_sha256": "42a3be7e41bc03435b0943b96138a73db9c033d0bf2d7c13d26b2c2e0eedd0d0",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 11,
+          "events": 243,
+          "raw_12_2_events": 243,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_11.fz",
+          "raw_sha256": "0fcaa230549405d4e51cdeb704a9936da5f03e0f94837d316f002fad7c72f9c9",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 15,
+          "events": 270,
+          "raw_12_2_events": 270,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_15.fz",
+          "raw_sha256": "97bdb099d3bc9701c5b69e9e3dbdc29223578e9d4384ee3d638e314189094829",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 19,
+          "events": 294,
+          "raw_12_2_events": 294,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_19.fz",
+          "raw_sha256": "567d2fa16c5d1ec21203bb98cb815d9fa9c946aadf1f22be483f90777df68fa7",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 23,
+          "events": 294,
+          "raw_12_2_events": 294,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_23.fz",
+          "raw_sha256": "8f1a65f9214d0fba8a0e164187d7d15063d46c0aa8811fe7b29c7d92a79bf202",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 27,
+          "events": 249,
+          "raw_12_2_events": 249,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_27.fz",
+          "raw_sha256": "8e47fcc627e27e47f3f634ec2fd633c7d11b43afdec10b63432f167c452b7df9",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 31,
+          "events": 302,
+          "raw_12_2_events": 302,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_31.fz",
+          "raw_sha256": "0ddfcfe9413ecc792136da1f6c1a20e6c25653423aa8c49a9a540a22ef47a06d",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 35,
+          "events": 278,
+          "raw_12_2_events": 278,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_35.fz",
+          "raw_sha256": "ad5517378edda3ef9e16c96a7f5eee6384e28c0beba7dd64b90905dd8f3c5c96",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 39,
+          "events": 262,
+          "raw_12_2_events": 262,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_39.fz",
+          "raw_sha256": "9dc46c35fef2fff984e85d591f0c8913c626c1969b48c724e2629d038f5bc152",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 43,
+          "events": 265,
+          "raw_12_2_events": 265,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_43.fz",
+          "raw_sha256": "8725b2f6a36e092aeecd8ce72c0bc393d94c673eedfce9d1a3eb541c7643d876",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 47,
+          "events": 259,
+          "raw_12_2_events": 259,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_47.fz",
+          "raw_sha256": "1f218ca288909a5d0e0ec05454eafb653bba4e5b5ad4ed439eac40549c16d22f",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 51,
+          "events": 264,
+          "raw_12_2_events": 264,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_51.fz",
+          "raw_sha256": "082827cb905eda6979f4f6f6be61c5b8c395eae91425cfeea7d772ffaa0f4ba4",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 55,
+          "events": 259,
+          "raw_12_2_events": 259,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_55.fz",
+          "raw_sha256": "48e61edc554b1429f98f5d43b0bc395d5f7af67a065164110dec9e973babe22a",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 59,
+          "events": 271,
+          "raw_12_2_events": 271,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_59.fz",
+          "raw_sha256": "21915f86756e15c35c78383f8305ca71576b3f2553e941a961dae40f3a8e1ca6",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 63,
+          "events": 270,
+          "raw_12_2_events": 270,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_63.fz",
+          "raw_sha256": "aadd00c3866460d79b32e74bd7eca6304a3f5433a769fbb2a85836f71a74d2fb",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 67,
+          "events": 270,
+          "raw_12_2_events": 270,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_67.fz",
+          "raw_sha256": "3b6d0afbaddee8ce1d48fa1b05cc3e72e662ec1c03dbd2d7c6df203087e92b9e",
+          "mismatch_detail": {}
+        },
+        {
+          "frame": 71,
+          "events": 275,
+          "raw_12_2_events": 275,
+          "all_fields_exact": true,
+          "sigma_exact": true,
+          "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_100_rows_71.fz",
+          "raw_sha256": "10d2eca38b2e0f338e06d3a69aab1ece8fdd32034e8f2526438e5f750605dda2",
+          "mismatch_detail": {}
+        }
+      ],
+      "n_frames": 18,
+      "cached_events": 4878,
+      "all_raw_frames_exact": true,
+      "raw_12_2_total_events": 4878,
+      "raw_12_2_counts_by_grade": {
+        "morph_single": 22,
+        "morph_2split": 198,
+        "morph_Lsplit": 525,
+        "morph_Csplit": 49,
+        "morph_extended": 3479
+      },
+      "raw_12_2_counts_match_csv": true,
+      "raw_12_2_rounded_mean_per_image": [
+        1,
+        11,
+        29,
+        3,
+        193
+      ],
+      "raw_12_2_table_matches": true,
+      "morphology_cuts": {
+        "flux_min": 100000.0,
+        "flux_max": 500000.0,
+        "x_min": 8,
+        "x_max": 537,
+        "y_min": 0,
+        "y_max": 639,
+        "grade_filter": [
+          "single",
+          "2-split",
+          "L-split",
+          "C-split",
+          "extended"
+        ]
+      },
+      "counts_by_grade": {
+        "morph_single": 22,
+        "morph_2split": 198,
+        "morph_Lsplit": 525,
+        "morph_Csplit": 49,
+        "morph_extended": 3479
+      },
+      "csv_counts_match": true,
+      "csv_frame_count_matches": true,
+      "mean_per_image": [
+        1.2222222222222223,
+        11.0,
+        29.166666666666668,
+        2.7222222222222223,
+        193.27777777777777
+      ],
+      "rounded_mean_per_image": [
+        1,
+        11,
+        29,
+        3,
+        193
+      ],
+      "manuscript_values": [
+        1,
+        11,
+        29,
+        3,
+        193
+      ],
+      "table_matches": true
+    }
+  ],
+  "interpretation": "Every Table 3 count is reproduced directly from raw data with event=12 sigma, split=2 sigma. Any pre-selection cache differences are retained explicitly per frame; a matching lower-seed control establishes consistency with that configuration, not the unique historical cause of the cache difference."
+}

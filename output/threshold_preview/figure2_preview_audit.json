@@ -1,0 +1,513 @@
+{
+  "raw_path": "G:\\My Drive\\DarkNESS\\data\\I002\\dark_20m_1300_rows_9.fz",
+  "raw_sha256": "efdd932b2575cdc0321381cd5f2b83a9cbf1db4dcec088345504149f6d27844a",
+  "original_figure_sha256": "5db7c423c89f7235a6ed4b2dbb36239a31eb974d532675e61329a2f9875b1ad1",
+  "original_figure_unchanged": true,
+  "sigma_adu": 617.7499999999856,
+  "tile_active_image_coordinates": [
+    86,
+    150,
+    0,
+    64
+  ],
+  "source_hashes": {
+    "src\\pipeline.py": "5bfe6fb3c895dbcccaa29186aad44afa1d9d615cf72fa93548d7c80a7e6cc294",
+    "src\\extract.py": "e8047691724e12a4ceee860b91eef4004e7d4e84038b86ca5b317888c57dc300"
+  },
+  "note": "Reconstruct a threshold-comparison preview of the Figure 2 tile.\n\nThe original plotting script has not been located. This uses the current Xray2\nextractor/classifier, labels clusters larger than its 25-pixel validation limit\nexplicitly, and does not attempt to reconstruct the old cosmic classifier.\nWrites previews and their audit only; never edits the paper figure or catalogs.\n",
+  "configurations": [
+    {
+      "event_sigma": 9,
+      "split_sigma": 3,
+      "colored_pixels_in_tile": 179,
+      "clusters_intersecting_tile": 29,
+      "clusters": [
+        {
+          "detection_id": 7,
+          "grade": "Single",
+          "full_cluster_pixels": 1,
+          "pixels_in_tile": 1,
+          "flux_adu": 294642.625,
+          "peak_sigma": 476.9609469850375
+        },
+        {
+          "detection_id": 12,
+          "grade": "L-split",
+          "full_cluster_pixels": 3,
+          "pixels_in_tile": 3,
+          "flux_adu": 288793.0625,
+          "peak_sigma": 415.2150698098033
+        },
+        {
+          "detection_id": 24,
+          "grade": "Extended",
+          "full_cluster_pixels": 7,
+          "pixels_in_tile": 7,
+          "flux_adu": 295713.5,
+          "peak_sigma": 439.6134662080232
+        },
+        {
+          "detection_id": 25,
+          "grade": "Single",
+          "full_cluster_pixels": 1,
+          "pixels_in_tile": 1,
+          "flux_adu": 287366.0625,
+          "peak_sigma": 465.1818089842278
+        },
+        {
+          "detection_id": 42,
+          "grade": "Over 25 pixels (rejected)",
+          "full_cluster_pixels": 195,
+          "pixels_in_tile": 80,
+          "flux_adu": 18306662.0,
+          "peak_sigma": 569.7917847025628
+        },
+        {
+          "detection_id": 43,
+          "grade": "2-split",
+          "full_cluster_pixels": 2,
+          "pixels_in_tile": 2,
+          "flux_adu": 284488.5,
+          "peak_sigma": 432.2200526102893
+        },
+        {
+          "detection_id": 45,
+          "grade": "Single",
+          "full_cluster_pixels": 1,
+          "pixels_in_tile": 1,
+          "flux_adu": 289895.5,
+          "peak_sigma": 469.2764063132445
+        },
+        {
+          "detection_id": 50,
+          "grade": "Extended",
+          "full_cluster_pixels": 4,
+          "pixels_in_tile": 4,
+          "flux_adu": 275972.09375,
+          "peak_sigma": 362.42169162283324
+        },
+        {
+          "detection_id": 72,
+          "grade": "Extended",
+          "full_cluster_pixels": 6,
+          "pixels_in_tile": 6,
+          "flux_adu": 316982.75,
+          "peak_sigma": 255.9128642250161
+        },
+        {
+          "detection_id": 78,
+          "grade": "2-split",
+          "full_cluster_pixels": 2,
+          "pixels_in_tile": 2,
+          "flux_adu": 287508.96875,
+          "peak_sigma": 458.0940914609577
+        },
+        {
+          "detection_id": 84,
+          "grade": "2-split",
+          "full_cluster_pixels": 2,
+          "pixels_in_tile": 2,
+          "flux_adu": 288067.78125,
+          "peak_sigma": 447.9071732092375
+        },
+        {
+          "detection_id": 89,
+          "grade": "L-split",
+          "full_cluster_pixels": 3,
+          "pixels_in_tile": 3,
+          "flux_adu": 281816.21875,
+          "peak_sigma": 251.67409449616127
+        },
+        {
+          "detection_id": 90,
+          "grade": "L-split",
+          "full_cluster_pixels": 4,
+          "pixels_in_tile": 4,
+          "flux_adu": 73154.0,
+          "peak_sigma": 42.445704547754936
+        },
+        {
+          "detection_id": 93,
+          "grade": "2-split",
+          "full_cluster_pixels": 2,
+          "pixels_in_tile": 2,
+          "flux_adu": 288992.78125,
+          "peak_sigma": 383.0961908134448
+        },
+        {
+          "detection_id": 98,
+          "grade": "2-split",
+          "full_cluster_pixels": 2,
+          "pixels_in_tile": 2,
+          "flux_adu": 284487.4375,
+          "peak_sigma": 341.5335137596195
+        },
+        {
+          "detection_id": 99,
+          "grade": "L-split",
+          "full_cluster_pixels": 3,
+          "pixels_in_tile": 3,
+          "flux_adu": 187032.109375,
+          "peak_sigma": 285.4829775394644
+        },
+        {
+          "detection_id": 108,
+          "grade": "Extended",
+          "full_cluster_pixels": 5,
+          "pixels_in_tile": 5,
+          "flux_adu": 295080.75,
+          "peak_sigma": 261.571656212066
+        },
+        {
+          "detection_id": 114,
+          "grade": "2-split",
+          "full_cluster_pixels": 2,
+          "pixels_in_tile": 2,
+          "flux_adu": 295981.0625,
+          "peak_sigma": 474.44400040470555
+        },
+        {
+          "detection_id": 123,
+          "grade": "Extended",
+          "full_cluster_pixels": 5,
+          "pixels_in_tile": 5,
+          "flux_adu": 289970.875,
+          "peak_sigma": 327.35069303926304
+        },
+        {
+          "detection_id": 129,
+          "grade": "Extended",
+          "full_cluster_pixels": 9,
+          "pixels_in_tile": 9,
+          "flux_adu": 278905.59375,
+          "peak_sigma": 206.75830888304813
+        },
+        {
+          "detection_id": 138,
+          "grade": "L-split",
+          "full_cluster_pixels": 4,
+          "pixels_in_tile": 4,
+          "flux_adu": 315078.3125,
+          "peak_sigma": 252.19460744638388
+        },
+        {
+          "detection_id": 158,
+          "grade": "Extended",
+          "full_cluster_pixels": 9,
+          "pixels_in_tile": 9,
+          "flux_adu": 265125.375,
+          "peak_sigma": 250.72331545933406
+        },
+        {
+          "detection_id": 169,
+          "grade": "C-split",
+          "full_cluster_pixels": 3,
+          "pixels_in_tile": 3,
+          "flux_adu": 290635.96875,
+          "peak_sigma": 400.72450424930116
+        },
+        {
+          "detection_id": 175,
+          "grade": "L-split",
+          "full_cluster_pixels": 3,
+          "pixels_in_tile": 3,
+          "flux_adu": 282889.28125,
+          "peak_sigma": 310.6291734115815
+        },
+        {
+          "detection_id": 176,
+          "grade": "2-split",
+          "full_cluster_pixels": 2,
+          "pixels_in_tile": 2,
+          "flux_adu": 320723.375,
+          "peak_sigma": 514.171388101995
+        },
+        {
+          "detection_id": 180,
+          "grade": "Single",
+          "full_cluster_pixels": 1,
+          "pixels_in_tile": 1,
+          "flux_adu": 281729.71875,
+          "peak_sigma": 456.0578207203668
+        },
+        {
+          "detection_id": 186,
+          "grade": "Extended",
+          "full_cluster_pixels": 11,
+          "pixels_in_tile": 10,
+          "flux_adu": 577547.25,
+          "peak_sigma": 291.506171590456
+        },
+        {
+          "detection_id": 188,
+          "grade": "2-split",
+          "full_cluster_pixels": 2,
+          "pixels_in_tile": 2,
+          "flux_adu": 284232.5625,
+          "peak_sigma": 446.0393059490189
+        },
+        {
+          "detection_id": 193,
+          "grade": "2-split",
+          "full_cluster_pixels": 2,
+          "pixels_in_tile": 1,
+          "flux_adu": 287312.3125,
+          "peak_sigma": 397.27289053015903
+        }
+      ],
+      "pixels_by_display_class": {
+        "Background": 3917,
+        "Single": 4,
+        "2-split": 17,
+        "L-split": 20,
+        "C-split": 3,
+        "Extended": 55,
+        "Over 25 pixels (rejected)": 80
+      }
+    },
+    {
+      "event_sigma": 12,
+      "split_sigma": 2,
+      "colored_pixels_in_tile": 211,
+      "clusters_intersecting_tile": 28,
+      "clusters": [
+        {
+          "detection_id": 8,
+          "grade": "Single",
+          "full_cluster_pixels": 1,
+          "pixels_in_tile": 1,
+          "flux_adu": 294642.625,
+          "peak_sigma": 476.9609469850375
+        },
+        {
+          "detection_id": 12,
+          "grade": "L-split",
+          "full_cluster_pixels": 3,
+          "pixels_in_tile": 3,
+          "flux_adu": 288793.0625,
+          "peak_sigma": 415.2150698098033
+        },
+        {
+          "detection_id": 23,
+          "grade": "C-split",
+          "full_cluster_pixels": 3,
+          "pixels_in_tile": 3,
+          "flux_adu": 289953.96875,
+          "peak_sigma": 465.1818089842278
+        },
+        {
+          "detection_id": 25,
+          "grade": "Extended",
+          "full_cluster_pixels": 8,
+          "pixels_in_tile": 8,
+          "flux_adu": 296985.375,
+          "peak_sigma": 439.6134662080232
+        },
+        {
+          "detection_id": 42,
+          "grade": "Over 25 pixels (rejected)",
+          "full_cluster_pixels": 205,
+          "pixels_in_tile": 85,
+          "flux_adu": 18322514.0,
+          "peak_sigma": 569.7917847025628
+        },
+        {
+          "detection_id": 43,
+          "grade": "2-split",
+          "full_cluster_pixels": 2,
+          "pixels_in_tile": 2,
+          "flux_adu": 284488.5,
+          "peak_sigma": 432.2200526102893
+        },
+        {
+          "detection_id": 46,
+          "grade": "Single",
+          "full_cluster_pixels": 1,
+          "pixels_in_tile": 1,
+          "flux_adu": 289895.5,
+          "peak_sigma": 469.2764063132445
+        },
+        {
+          "detection_id": 50,
+          "grade": "Extended",
+          "full_cluster_pixels": 4,
+          "pixels_in_tile": 4,
+          "flux_adu": 275972.09375,
+          "peak_sigma": 362.42169162283324
+        },
+        {
+          "detection_id": 69,
+          "grade": "Extended",
+          "full_cluster_pixels": 7,
+          "pixels_in_tile": 7,
+          "flux_adu": 318775.875,
+          "peak_sigma": 255.9128642250161
+        },
+        {
+          "detection_id": 75,
+          "grade": "C-split",
+          "full_cluster_pixels": 3,
+          "pixels_in_tile": 3,
+          "flux_adu": 289090.34375,
+          "peak_sigma": 458.0940914609577
+        },
+        {
+          "detection_id": 81,
+          "grade": "2-split",
+          "full_cluster_pixels": 2,
+          "pixels_in_tile": 2,
+          "flux_adu": 288067.78125,
+          "peak_sigma": 447.9071732092375
+        },
+        {
+          "detection_id": 86,
+          "grade": "Extended",
+          "full_cluster_pixels": 4,
+          "pixels_in_tile": 4,
+          "flux_adu": 283557.34375,
+          "peak_sigma": 251.67409449616127
+        },
+        {
+          "detection_id": 87,
+          "grade": "L-split",
+          "full_cluster_pixels": 4,
+          "pixels_in_tile": 4,
+          "flux_adu": 73154.0,
+          "peak_sigma": 42.445704547754936
+        },
+        {
+          "detection_id": 90,
+          "grade": "L-split",
+          "full_cluster_pixels": 4,
+          "pixels_in_tile": 4,
+          "flux_adu": 287713.0,
+          "peak_sigma": 341.5335137596195
+        },
+        {
+          "detection_id": 91,
+          "grade": "2-split",
+          "full_cluster_pixels": 2,
+          "pixels_in_tile": 2,
+          "flux_adu": 288992.78125,
+          "peak_sigma": 383.0961908134448
+        },
+        {
+          "detection_id": 97,
+          "grade": "Extended",
+          "full_cluster_pixels": 7,
+          "pixels_in_tile": 7,
+          "flux_adu": 193499.15625,
+          "peak_sigma": 285.4829775394644
+        },
+        {
+          "detection_id": 105,
+          "grade": "Extended",
+          "full_cluster_pixels": 5,
+          "pixels_in_tile": 5,
+          "flux_adu": 295080.75,
+          "peak_sigma": 261.571656212066
+        },
+        {
+          "detection_id": 113,
+          "grade": "2-split",
+          "full_cluster_pixels": 2,
+          "pixels_in_tile": 2,
+          "flux_adu": 295981.0625,
+          "peak_sigma": 474.44400040470555
+        },
+        {
+          "detection_id": 120,
+          "grade": "Extended",
+          "full_cluster_pixels": 7,
+          "pixels_in_tile": 7,
+          "flux_adu": 292862.375,
+          "peak_sigma": 327.35069303926304
+        },
+        {
+          "detection_id": 126,
+          "grade": "Extended",
+          "full_cluster_pixels": 12,
+          "pixels_in_tile": 12,
+          "flux_adu": 283887.9375,
+          "peak_sigma": 206.75830888304813
+        },
+        {
+          "detection_id": 135,
+          "grade": "Extended",
+          "full_cluster_pixels": 5,
+          "pixels_in_tile": 5,
+          "flux_adu": 316676.4375,
+          "peak_sigma": 252.19460744638388
+        },
+        {
+          "detection_id": 155,
+          "grade": "Over 25 pixels (rejected)",
+          "full_cluster_pixels": 29,
+          "pixels_in_tile": 27,
+          "flux_adu": 857257.9375,
+          "peak_sigma": 291.506171590456
+        },
+        {
+          "detection_id": 166,
+          "grade": "C-split",
+          "full_cluster_pixels": 3,
+          "pixels_in_tile": 3,
+          "flux_adu": 290635.96875,
+          "peak_sigma": 400.72450424930116
+        },
+        {
+          "detection_id": 173,
+          "grade": "L-split",
+          "full_cluster_pixels": 4,
+          "pixels_in_tile": 4,
+          "flux_adu": 284566.21875,
+          "peak_sigma": 310.6291734115815
+        },
+        {
+          "detection_id": 174,
+          "grade": "2-split",
+          "full_cluster_pixels": 2,
+          "pixels_in_tile": 2,
+          "flux_adu": 320723.375,
+          "peak_sigma": 514.171388101995
+        },
+        {
+          "detection_id": 178,
+          "grade": "Single",
+          "full_cluster_pixels": 1,
+          "pixels_in_tile": 1,
+          "flux_adu": 281729.71875,
+          "peak_sigma": 456.0578207203668
+        },
+        {
+          "detection_id": 184,
+          "grade": "2-split",
+          "full_cluster_pixels": 2,
+          "pixels_in_tile": 2,
+          "flux_adu": 284232.5625,
+          "peak_sigma": 446.0393059490189
+        },
+        {
+          "detection_id": 189,
+          "grade": "C-split",
+          "full_cluster_pixels": 4,
+          "pixels_in_tile": 1,
+          "flux_adu": 291056.28125,
+          "peak_sigma": 397.27289053015903
+        }
+      ],
+      "pixels_by_display_class": {
+        "Background": 3885,
+        "Single": 3,
+        "2-split": 12,
+        "L-split": 15,
+        "C-split": 10,
+        "Extended": 59,
+        "Over 25 pixels (rejected)": 112
+      }
+    }
+  ],
+  "pixels_whose_display_class_changes": 67,
+  "new_foreground_pixels": 32,
+  "lost_foreground_pixels": 0
+}

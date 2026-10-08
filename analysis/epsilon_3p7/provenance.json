@@ -1,0 +1,72 @@
+{
+  "captured_date": "2026-10-08",
+  "paper_baseline_commit": "b1e5938",
+  "sources": [
+    {
+      "path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\processed\\lotem01_r1300A2.csv",
+      "sha256": "91cd018cd83510de9ff4ffe8bc1fc7c3cc895160c79efa5e99900f03d0cac475",
+      "snapshot": "lotem01_r1300A2.csv"
+    },
+    {
+      "path": "G:\\My Drive\\DarkNESS\\data\\I002\\processed\\I002_r1300A2.csv",
+      "sha256": "e8c550c2285f579b770f29ec8e39a06a809546dd758105ffa2f9384924c2f619",
+      "snapshot": "I002_r1300A2.csv"
+    },
+    {
+      "path": "G:\\My Drive\\DarkNESS\\data\\I002\\processed\\I002_r1300A4.csv",
+      "sha256": "89a616fa3c6a2c04440c2fd5c8028c46fd7d12364979fe342a28e8e44d922f6c",
+      "snapshot": "I002_r1300A4.csv"
+    },
+    {
+      "path": "G:\\My Drive\\DarkNESS\\data\\lotem01\\processed\\lotem01_r100A2.csv",
+      "sha256": "13024c2ca566174e7748b12d4881068819ce0ac5dd6e3378a1d3f5c076fcd221",
+      "snapshot": "lotem01_r100A2.csv"
+    },
+    {
+      "path": "G:\\My Drive\\DarkNESS\\data\\I002\\processed\\I002_r100A2.csv",
+      "sha256": "6192106c189c1c62d12f482281a71e9e73d1ea1991a0cb692e44a8f125d6d5b5",
+      "snapshot": "I002_r100A2.csv"
+    },
+    {
+      "path": "G:\\My Drive\\DarkNESS\\data\\I002\\processed\\I002_r100A4.csv",
+      "sha256": "3b012e769a9a8176c172f3914c46dcc9f65d04a6ba0da700d908a51667c6810f",
+      "snapshot": "I002_r100A4.csv"
+    },
+    {
+      "path": "G:\\My Drive\\DarkNESS\\data\\I002\\processed\\I002_r1300A2_dataset.npz",
+      "sha256": "7e3f204b12a8e2bf62ea3c99798cbbf41b06f4569f8360b7b55d9e474a6d3bda",
+      "snapshot": "I002_r1300A2_segment_inputs.npz",
+      "retained_fields": [
+        "x",
+        "y",
+        "flux"
+      ]
+    },
+    {
+      "path": "G:\\My Drive\\DarkNESS\\data\\I002\\processed\\I002_r1300A4_dataset.npz",
+      "sha256": "e372d6a36b6b270ad0c9b800c6efca0651b696d89228faed58464d55ff333567",
+      "snapshot": "I002_r1300A4_segment_inputs.npz",
+      "retained_fields": [
+        "x",
+        "y",
+        "flux"
+      ]
+    },
+    {
+      "path": "C:\\Users\\phial\\Documents\\Python\\analysis\\Xray2\\lib\\fe55fit.py",
+      "sha256": "a3ad1dc755a32e1997d2ff128eac5c65a4c1151c6ec67efa553105c3d4ad4033",
+      "snapshot": "fe55fit.py"
+    }
+  ],
+  "snapshot_sha256": {
+    "fe55fit.py": "a3ad1dc755a32e1997d2ff128eac5c65a4c1151c6ec67efa553105c3d4ad4033",
+    "I002_r100A2.csv": "6192106c189c1c62d12f482281a71e9e73d1ea1991a0cb692e44a8f125d6d5b5",
+    "I002_r100A4.csv": "3b012e769a9a8176c172f3914c46dcc9f65d04a6ba0da700d908a51667c6810f",
+    "I002_r1300A2.csv": "e8c550c2285f579b770f29ec8e39a06a809546dd758105ffa2f9384924c2f619",
+    "I002_r1300A2_segment_inputs.npz": "cfbfd0bd87e736765e428b57f5aa9b203d7738f4d580370a54e9fbb28289fc14",
+    "I002_r1300A4.csv": "89a616fa3c6a2c04440c2fd5c8028c46fd7d12364979fe342a28e8e44d922f6c",
+    "I002_r1300A4_segment_inputs.npz": "1ff66e3f350091538e64324303ed9a1145dc50214db50e093e3f36fc4efb75c6",
+    "lotem01_r100A2.csv": "13024c2ca566174e7748b12d4881068819ce0ac5dd6e3378a1d3f5c076fcd221",
+    "lotem01_r1300A2.csv": "91cd018cd83510de9ff4ffe8bc1fc7c3cc895160c79efa5e99900f03d0cac475"
+  }
+}

@@ -1,0 +1,5 @@
+# Preserve the exact bytes of scientific snapshots and audit artifacts.
+analysis/epsilon_3p7/** -text whitespace=cr-at-eol
+output/** -text whitespace=cr-at-eol
+# The frozen source copy intentionally retains its original whitespace.
+analysis/epsilon_3p7/baseline/fe55fit.py -whitespace

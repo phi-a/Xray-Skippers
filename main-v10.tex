@@ -294,7 +294,7 @@ Collectively, the gain, energy resolution, and CTI measurements provide a consis
 
 \textcolor{blue}{To map the measured laboratory degradation to mission orbits, AP9 trapped-proton spectra are folded with silicon proton NIEL values, interpolated in log--log space across 10--316~MeV~\cite{Jun_2003}. The calculation is normalized to the laboratory DDD-to-fluence ratio at 217~MeV. This NIEL weighting gives lower-energy protons greater weight in the integrated dose. The AE9/AP9-IRENE (v1.58) perturbed-mean simulations use an ISS-like orbit (410~km, $51.6^\circ$) and an SSO (550~km, $97.0^\circ$, 12{:}00 LTAN). For each orbit, the 95th percentile of cumulative DDD across 40 scenarios defines the dose used to evaluate the mission energy-resolution bounds in Table~\ref{tab:leo_degradation}.}
 
-\textcolor{blue}{Two empirical dose-scaling models are used to bound the on-orbit energy resolution. The linear model assumes that the excess fitted FWHM is proportional to DDD. The laboratory comparison gives the damage coefficient}
+\textcolor{blue}{Linear fits to radiation-induced CTI versus NIEL-weighted dose in p-channel CCDs~\cite{bebek:2002RadiationPchannel} motivate two empirical models to bound on-orbit energy resolution. The linear model adds a DDD-proportional increase to the reference FWHM. The laboratory comparison gives the damage coefficient}
 \begin{equation}
     k_{\mathrm{DDD}} \equiv
     \frac{\Delta \mathrm{FWHM}}{\Delta \mathrm{DDD}}
@@ -302,7 +302,7 @@ Collectively, the gain, energy resolution, and CTI measurements provide a consis
     \mathrm{eV}\,(\mathrm{MeV\,g^{-1}})^{-1},
     \label{eq:kddd}
 \end{equation}
-\textcolor{blue}{where $\Delta$FWHM is the difference between the full-quadrant B4 and C2 widths. The quadrature model assumes that an effective broadening component scales linearly with DDD. The model combines this component in quadrature with the reference width. Its coefficient and FWHM are}
+\textcolor{blue}{where $\Delta$FWHM is the difference between the full-quadrant B4 and C2 widths. The quadrature model instead combines a DDD-proportional broadening term in quadrature with the reference FWHM. Its coefficient and FWHM are}
 \begingroup
 \color{blue}
 \begin{equation}

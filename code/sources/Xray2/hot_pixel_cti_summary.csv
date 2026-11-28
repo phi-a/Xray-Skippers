@@ -1,4 +1,0 @@
-Dataset,CTI,Slope [ADU/px],Intercept [ADU],Fit Span Ny [px],Inliers,Hot Pixels,Total Pixels
-NI2,1.148e-04,-37.6465,327959.5,625,467,467,"77,624"
-IA2,2.424e-04,-69.8211,288084.4,555,279,279,"47,885"
-BI4,6.946e-04,-186.3851,268353.5,637,24,"1,302","55,294"

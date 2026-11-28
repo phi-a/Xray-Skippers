@@ -1,2 +1,0 @@
-# Preserve the exact bytes recorded in source-manifest.json.
-sources/** -text

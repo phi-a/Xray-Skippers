@@ -1,0 +1,246 @@
+[
+  {
+    "path": "sources/Xray2/LICENSE",
+    "sha256": "3f510b4d7d4f21ab2f9969f6356b60ab0b5eba30cefe9a3a2a27fc4fc51d049e",
+    "original_sha256": "3f510b4d7d4f21ab2f9969f6356b60ab0b5eba30cefe9a3a2a27fc4fc51d049e",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/lib/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/lib/ArchiveLib.py",
+    "sha256": "8f7b63234556d62570e5db48eb64f44c75a677c67fbf9f96564d0a746187ec11",
+    "original_sha256": "8f7b63234556d62570e5db48eb64f44c75a677c67fbf9f96564d0a746187ec11",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": true
+  },
+  {
+    "path": "sources/Xray2/lib/ExtractLib.py",
+    "sha256": "905cedd13a046874bb83abec269a02759246b9f43b1e59eca4e228b5334a0f3e",
+    "original_sha256": "905cedd13a046874bb83abec269a02759246b9f43b1e59eca4e228b5334a0f3e",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": true
+  },
+  {
+    "path": "sources/Xray2/lib/overscan.py",
+    "sha256": "46744906cfac84a57b2fd03afe78fa06eea7478732d4fe8e6dd7434d32f8af6b",
+    "original_sha256": "46744906cfac84a57b2fd03afe78fa06eea7478732d4fe8e6dd7434d32f8af6b",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": true
+  },
+  {
+    "path": "sources/Xray2/lib/calibration.py",
+    "sha256": "a2a0dc6d56b373765adc465016c95b2a601dd5247e9d73a607560fbe8513e049",
+    "original_sha256": "a2a0dc6d56b373765adc465016c95b2a601dd5247e9d73a607560fbe8513e049",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/lib/fe55fit.py",
+    "sha256": "29806b1d92c43f9360a4dde434ef2e3d53f6e97273fa61361a5c149548d870d0",
+    "original_sha256": "29806b1d92c43f9360a4dde434ef2e3d53f6e97273fa61361a5c149548d870d0",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": true
+  },
+  {
+    "path": "sources/Xray2/lib/latex_export.py",
+    "sha256": "3db4d17636398e19c46cc62b545991ff4c54f302c0ebdf0adb3b1a77e4a936f0",
+    "original_sha256": "3db4d17636398e19c46cc62b545991ff4c54f302c0ebdf0adb3b1a77e4a936f0",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/lib/GradeDecomposition.py",
+    "sha256": "ef3fcf5a4480cfc91549ef9a775a2301fe6f0428091768f874ecaee690577f52",
+    "original_sha256": "ef3fcf5a4480cfc91549ef9a775a2301fe6f0428091768f874ecaee690577f52",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/lib/NoiseDecomposition.py",
+    "sha256": "8ca0aa82ee7a2b5537925214281f653fe91a8cfdcfff605064b5e419fe8e98fc",
+    "original_sha256": "8ca0aa82ee7a2b5537925214281f653fe91a8cfdcfff605064b5e419fe8e98fc",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/lib/UtilsLib.py",
+    "sha256": "6e95c629057f72b01e44f6d0043f7ce0c0abe00a1bf274b6792457955002924a",
+    "original_sha256": "6e95c629057f72b01e44f6d0043f7ce0c0abe00a1bf274b6792457955002924a",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/lib/ViewLib.py",
+    "sha256": "4133d315c138119bf4597ed7d2baeec840158e0079df7ef5feb2d935e78902f7",
+    "original_sha256": "4133d315c138119bf4597ed7d2baeec840158e0079df7ef5feb2d935e78902f7",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/src/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/src/config/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/src/config/settings.py",
+    "sha256": "9f827cb692c7fde08da7cd65c9386e52dc5e7df41d3ac91aeec5da5769b60f1b",
+    "original_sha256": "9f827cb692c7fde08da7cd65c9386e52dc5e7df41d3ac91aeec5da5769b60f1b",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": true
+  },
+  {
+    "path": "sources/Xray2/src/extract.py",
+    "sha256": "e8047691724e12a4ceee860b91eef4004e7d4e84038b86ca5b317888c57dc300",
+    "original_sha256": "e8047691724e12a4ceee860b91eef4004e7d4e84038b86ca5b317888c57dc300",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": true
+  },
+  {
+    "path": "sources/Xray2/src/pipeline.py",
+    "sha256": "5bfe6fb3c895dbcccaa29186aad44afa1d9d615cf72fa93548d7c80a7e6cc294",
+    "original_sha256": "5bfe6fb3c895dbcccaa29186aad44afa1d9d615cf72fa93548d7c80a7e6cc294",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": true
+  },
+  {
+    "path": "sources/Xray2/src/export.py",
+    "sha256": "489c77b0a70e95d086a3d7f46e32e18b777aecd891a2dc4d8dd206c14cf61b0c",
+    "original_sha256": "489c77b0a70e95d086a3d7f46e32e18b777aecd891a2dc4d8dd206c14cf61b0c",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/src/viewer.py",
+    "sha256": "b4843d9ff4c4aa74e323158570a1fb472aff69b28e75292539530e7c0a765110",
+    "original_sha256": "b4843d9ff4c4aa74e323158570a1fb472aff69b28e75292539530e7c0a765110",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/process_results.py",
+    "sha256": "133688feb4c34cc6e3dadf6fc69f191269a93389b38f088fa9820ffa4577fe8a",
+    "original_sha256": "133688feb4c34cc6e3dadf6fc69f191269a93389b38f088fa9820ffa4577fe8a",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/analysis_I002_GAINtrend.ipynb",
+    "sha256": "2ba0e1306a135b73212d73b29abacd49ce32e44aeeaa21ead253456a9e6b692b",
+    "original_sha256": "aeba1018492ab024507979082f8bec962493a317d5181aa5a0d70fdcdcbf3944",
+    "capture": "notebook outputs and execution counts removed; source cells unchanged",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/HotPixelCTI1300.ipynb",
+    "sha256": "993aea1edd7024ae8f950b38c4175d60019507ad731e4c0a62074f910c3987a1",
+    "original_sha256": "b19eeb1c250ab8b17efce9bd8a0d5386516141838db6cec390bdfedc19774cd2",
+    "capture": "notebook outputs and execution counts removed; source cells unchanged",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/hot_pixel_cti_summary.csv",
+    "sha256": "2143e58ee42cd259aaf6392d29307d5714883955946abdfd4853c9089eee87f0",
+    "original_sha256": "2143e58ee42cd259aaf6392d29307d5714883955946abdfd4853c9089eee87f0",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/XrayAnalysis_PUBLISH.ipynb",
+    "sha256": "979da40089f604066db668585cdbdec5bb4b360193ab1b06afd6bc8409a01fb1",
+    "original_sha256": "c33b02c0cd7def053b47c527e103aab6b4cc744b3274670c435a43419eec99aa",
+    "capture": "notebook outputs and execution counts removed; source cells unchanged",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/AP9_PerturbedMean_JunNIEL_LabNormalized.py",
+    "sha256": "b5b8d21ad71cb00792b2c6b63ce1216c70f75ba0413d7700dba06f1f3dcc3a62",
+    "original_sha256": "b5b8d21ad71cb00792b2c6b63ce1216c70f75ba0413d7700dba06f1f3dcc3a62",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/leo_degradation_table_JunNIEL_LabNormalized.tex",
+    "sha256": "6a3374bdec85b973001491f40de4f58c28993e321c166421bb9500d12ff5a726",
+    "original_sha256": "6a3374bdec85b973001491f40de4f58c28993e321c166421bb9500d12ff5a726",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/analysis_I002_r100A2.ipynb",
+    "sha256": "1882359059d579a6cebd285ec48408f45ef3adaa29905377650ac9b81bbf0046",
+    "original_sha256": "7cb614fe323d2d9799db6a6034f97cba84a77b807ee31045f5c319eb69c027e5",
+    "capture": "notebook outputs and execution counts removed; source cells unchanged",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/analysis_I002_r100A4.ipynb",
+    "sha256": "e58a9874460aebcc21eaa9d324e7890f8402cefc2c100c682a9d19311ec2bd51",
+    "original_sha256": "e30f984e66a9042d6c113c22033acd057d94cd9e50b38693a782f5202f4f6462",
+    "capture": "notebook outputs and execution counts removed; source cells unchanged",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/analysis_I002_r1300A2.ipynb",
+    "sha256": "d990bc89d55ae85d94bd42765f00f7c7698c93c8433b4978b0e93319bb874a41",
+    "original_sha256": "151c19433078e809879574f49ca33c3bfbac7baaba0582562afcb046bb8deda2",
+    "capture": "notebook outputs and execution counts removed; source cells unchanged",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/analysis_I002_r1300A4.ipynb",
+    "sha256": "d43392bcede32b554135c8c819109902f2aad0ac3e7151165fd52bc6b5425734",
+    "original_sha256": "8bb15593de5e534c1122d0287041fd927aec27ee396e75a9f04fb3cf06c121dd",
+    "capture": "notebook outputs and execution counts removed; source cells unchanged",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/analysis_lotem01_r100A2.ipynb",
+    "sha256": "43a631794b1a5ca086dc29c717dc30d97fef265cca99c5ab24e0d4dd3cc4f4f4",
+    "original_sha256": "8f443bb6b8856e220b1fa2664e0da0886626339dbbff338537f0936abed9df07",
+    "capture": "notebook outputs and execution counts removed; source cells unchanged",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/analysis_lotem01_r1300A2.ipynb",
+    "sha256": "209efadc9bc84fb67738fb849b692d939214da8ca6979a1b077064b2202a5256",
+    "original_sha256": "be54561fa301a3bbff1097fd98c1c28ef22471ab33264da364142cb5925f141d",
+    "capture": "notebook outputs and execution counts removed; source cells unchanged",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray-morphology/LICENSE",
+    "sha256": "3f510b4d7d4f21ab2f9969f6356b60ab0b5eba30cefe9a3a2a27fc4fc51d049e",
+    "original_sha256": "3f510b4d7d4f21ab2f9969f6356b60ab0b5eba30cefe9a3a2a27fc4fc51d049e",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray-morphology/src/xmorphology.py",
+    "sha256": "169c6d5627fda93d7802fb718cae7c57a839abb5693dadadb229687872660732",
+    "original_sha256": "169c6d5627fda93d7802fb718cae7c57a839abb5693dadadb229687872660732",
+    "capture": "byte-for-byte copy",
+    "matches_historical_audit": null
+  },
+  {
+    "path": "sources/Xray2/HotPixelCTI1300-cell-1-output.txt",
+    "sha256": "4ff72abda0424a1911e95d0aa85f9d7759ddf0689291d7e9b5c16f9470094f70",
+    "original_sha256": "b19eeb1c250ab8b17efce9bd8a0d5386516141838db6cec390bdfedc19774cd2",
+    "capture": "saved text output of zero-based cell 1; source figure output not included"
+  }
+]

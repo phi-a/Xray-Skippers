@@ -5,6 +5,9 @@ colorlinks=true,urlcolor=blue,anchorcolor=blue,citecolor=blue,filecolor=blue,lin
 % --- Math & symbols ---
 \usepackage{siunitx}
 
+% -- Line numbers --
+\usepackage{lineno}
+
 % --- Figures & Tables & Graphics ---
 \usepackage{graphicx}
 \usepackage{booktabs, tabularx}
@@ -68,8 +71,15 @@ colorlinks=true,urlcolor=blue,anchorcolor=blue,citecolor=blue,filecolor=blue,lin
 \abstract{
 The Dark matter Nanosatellite Equipped with Skipper Sensors (DarkNESS) mission is a 6U NanoSatellite designed to search for X-ray lines from decaying dark matter using Skipper-CCDs.
 Thick, fully-depleted p-channel Skipper-CCDs provide low readout noise and high quantum efficiency for 2--10~keV X-rays, but their X-ray performance has not yet been demonstrated in the space environment.
-DarkNESS will operate in low-Earth orbit, where trapped protons induce displacement damage in the sensor that increases charge-transfer inefficiency and degrades the X-ray energy resolution. This work compares the X-ray line responses of a Skipper-CCD exposed to proton irradiation and a non-irradiated reference sensor and quantifies the associated spectral degradation. A sensor was exposed to 217~MeV protons at a fluence of $8.4\times10^{10}\,\mathrm{p\,cm^{-2}}$, corresponding to a displacement-damage dose \textcolor{blue}{3--8} times the three-year expectation for representative mid-inclination and Sun-synchronous low-Earth orbits. A $^{55}$Fe source was used to compare the energy resolution of the beam-exposed quadrant to adjacent unexposed quadrants and a non-irradiated reference sensor.
-\textcolor{blue}{These measurements quantify radiation-induced spectral degradation in Skipper-CCDs and provide model-dependent bounds on the end-of-life X-ray energy resolution for DarkNESS operation in low-Earth orbit.}
+DarkNESS will operate in low-Earth orbit, where trapped protons induce displacement damage in the sensor that increases charge-transfer inefficiency and degrades the X-ray energy resolution. This work characterizes the X-ray spectral response of a proton-irradiated Skipper-CCD and quantifies the associated degradation in energy resolution. 
+%A sensor was exposed to 217~MeV protons at a fluence of $8.4\times10^{10}\,\mathrm{p\,cm^{-2}}$, corresponding to a displacement-damage dose \textcolor{blue}{3--8} times the three-year expectation for representative mid-inclination and Sun-synchronous low-Earth orbits. 
+One quadrant of a Skipper-CCD was exposed to 217~MeV protons at a fluence of $8.4\times10^{10}$~p\,cm$^{-2}$, corresponding to a displacement-damage dose of $1.6\times10^8$~MeV\,g$^{-1}$ in silicon.
+This dose is approximately 3.5 and 8 times the expected three-year dose in representative Sun-synchronous and mid-inclination low-Earth orbits, respectively.
+A $^{55}$Fe source was used to compare the energy resolution of the beam-exposed quadrant, a quadrant outside the beam footprint, and a non-irradiated reference sensor.
+%A $^{55}$Fe source was used to compare the energy resolution of the beam-exposed quadrant to adjacent unexposed quadrants and a non-irradiated reference sensor.
+%\textcolor{blue}{These measurements quantify radiation-induced spectral degradation in Skipper-CCDs and provide model-dependent bounds on the end-of-life X-ray energy resolution for DarkNESS operation in low-Earth orbit.}
+\ns{The beam-exposed quadrant exhibited a FWHM energy resolution of $352\pm9$~eV at 5.9~keV, compared with $169\pm1$~eV in the non-irradiated reference sensor.}
+The measurements are used to calibrate two empirical dose-scaling models that estimate the X-ray energy resolution over the course of the DarkNESS mission.
 }
 
 \keywords{Charge-coupled devices (CCDs); Radiation damage to detector materials
@@ -82,25 +92,35 @@ DarkNESS will operate in low-Earth orbit, where trapped protons induce displacem
 
 \section{Introduction}
 \label{sec:intro}
+\linenumbers
 
 
-The Dark matter Nanosatellite Equipped with Skipper Sensors (DarkNESS) mission will deploy a 6U NanoSatellite in low-Earth orbit (LEO) to search for dark matter using Skipper Charge-Coupled Devices (Skipper-CCDs)~\cite{alpine:2025ASR}. The mission targets two dark matter channels: electron recoils from strongly interacting sub-GeV dark matter and X-ray lines from decaying dark matter. For the X-ray channel, the instrument's energy resolution determines the width of the analysis window used to search for unidentified X-ray lines,
-and improved resolution reduces the background integrated within each energy bin.
-The mission targets the Galactic Center to accumulate a $1$~Ms exposure, using wide-field photometry to resolve statistical excesses in the X-ray band. In parallel with its science program, DarkNESS serves as a technology demonstrator, advancing the technology readiness of Skipper-CCDs for space-based applications~\cite{Rauscher_2022}.
+The Dark matter Nanosatellite Equipped with Skipper Sensors (DarkNESS) mission will deploy a 6U NanoSatellite in low-Earth orbit (LEO) to search for dark matter using Skipper Charge-Coupled Devices (Skipper-CCDs)~\cite{alpine:2025ASR}. The mission targets two dark matter channels: electron recoils from strongly interacting sub-GeV dark matter and X-ray lines from decaying dark matter. 
+\ns{For the X-ray search, the mission plans to accumulate a 1~Ms exposure toward the Galactic Center region.} The instrument’s energy resolution determines the width of the line-search window, with better resolution allowing a narrower window and reducing the continuum background.
+%For the X-ray channel, the instrument's energy resolution determines the width of the analysis window used to search for unidentified X-ray lines,
+%and improved resolution reduces the background integrated within each energy bin.
+%The mission targets the Galactic Center to accumulate a $1$~Ms exposure, using wide-field photometry to resolve statistical excesses in the X-ray band. 
+In parallel with its science program, DarkNESS serves as a technology demonstrator, advancing the technology readiness of Skipper-CCDs for space-based applications~\cite{Rauscher_2022}.
 
-DarkNESS employs four 500 $\mu$m, fully-depleted p-channel Skipper-CCDs that provide sub-electron readout noise and high quantum efficiency in the 2--10~keV band. \phx{While Skipper-CCDs have demonstrated excellent performance in ground-based applications, they have not yet been operated in space. In the space radiation environment, protons can produce displacement damage in silicon, creating charge traps that degrade charge-transfer performance. P-channel CCDs mitigate these effects because they collect holes, which are less susceptible than electrons to capture by common radiation-induced trap species~\cite{bebek:2002RadiationPchannel}.} Previous studies exposed p-channel Skipper-CCDs to a 217~MeV proton beam, demonstrating successful Skipper readout post-irradiation and quantifying the radiation-induced trap densities and charge-transfer losses~\cite{roach:2024ProtonIrradiation,vergara:2025JINST}. However, the impact of radiation-induced damage on the X-ray spectral performance of Skipper-CCDs has not been studied.
+DarkNESS employs four 500-$\mu$m-thick, fully depleted p-channel Skipper-CCDs that provide sub-electron readout noise and high quantum efficiency in the 2--10~keV band. 
+Skipper-CCDs achieve sub-electron readout noise through repeated, non-destructive measurements of the charge in each pixel. This capability has been demonstrated in ground-based applications~\cite{tiffenberg:2017skipper,Marrufo_Villalpando_2024}, but Skipper-CCDs have not yet been operated in space.
+In the space radiation environment, protons can produce displacement damage in silicon, creating charge traps that degrade charge-transfer performance. P-channel CCDs mitigate these effects because they collect holes, which are less susceptible than electrons to capture by common radiation-induced trap species~\cite{bebek:2002RadiationPchannel}.
+Previous studies exposed p-channel Skipper-CCDs to a 217~MeV proton beam. These studies showed that the Skipper amplifiers remained operational after irradiation and quantified radiation-induced trap densities and charge-transfer losses~\cite{roach:2024ProtonIrradiation,vergara:2025JINST}.
+%However, the impact of radiation-induced damage on the X-ray spectral performance of Skipper-CCDs has not been studied.
 
-This work reports the response of an irradiated Skipper-CCD exposed to $^{55}$Fe X-rays, and compares it to a non-irradiated reference sensor. The analysis characterizes detector gain, energy resolution, and radiation-induced changes in charge transfer inefficiency (CTI). \textcolor{blue}{The measured spectral broadening is used to bound mission energy resolution under two dose-scaling models in representative LEO trapped-proton environments.}
+%This work reports the response of an irradiated Skipper-CCD exposed to $^{55}$Fe X-rays, and compares it to a non-irradiated reference sensor. The analysis characterizes detector gain, energy resolution, and radiation-induced changes in charge transfer inefficiency (CTI). 
+This work characterizes the X-ray spectral response of an irradiated Skipper-CCD using an $^{55}$Fe source. Detector gain, energy resolution, and charge-transfer inefficiency (CTI) are measured and compared with those of a non-irradiated reference sensor.
+\ns{The measured spectral broadening is used with two dose-scaling models to project the mission energy resolution for two representative LEO trapped-proton environments that bracket the anticipated DarkNESS orbital conditions.}
 
-The remainder of this paper is organized as follows. Section~\ref{sec:skipperccd} summarizes the Skipper-CCD architecture and the DarkNESS detector configuration. Section~\ref{sec:irradiation} describes the proton-irradiation campaign and the laboratory reference dose. Section~\ref{sec:methods} outlines the X-ray measurement setup, data analysis, and event-reconstruction procedure. Section~\ref{sec:results} presents the measured spectral response before and after irradiation and \textcolor{blue}{uses these results to bound end-of-life energy resolution in representative LEO trapped-proton environments.} Conclusions and future work are provided in Section~\ref{sec:conclusions}.
+The remainder of this paper is organized as follows. Section~\ref{sec:skipperccd} summarizes the Skipper-CCD architecture and the DarkNESS detector configuration. Section~\ref{sec:irradiation} describes the proton-irradiation campaign and the laboratory reference dose. Section~\ref{sec:methods} outlines the X-ray measurement setup, data analysis, and event-reconstruction procedure. Section~\ref{sec:results} compares the measured spectral responses of irradiated and reference sensors and \ns{uses these results to project the detector's energy resolution in representative LEO trapped-proton environments.} Conclusions and future work are provided in Section~\ref{sec:conclusions}.
 
 
 \section{Skipper-CCD Technology}
 \label{sec:skipperccd}
 
-Skipper-CCDs are silicon imagers that achieve ultra-low readout noise through a floating-gate amplifier that enables repeated, non-destructive measurements of the charge in each pixel~\cite{moroni:2011skipperCCD}. By averaging $N$ samples of each pixel, the readout noise is reduced as $\sigma_N\propto1/\sqrt{N}$, enabling sub-electron noise performance~\cite{tiffenberg:2017skipper}. This sub-electron readout noise combined with low dark current has enabled world-leading sensitivity in rare-event searches (Ref.~\cite{adari:2025SENSEI} and references therein). These same characteristics make Skipper-CCDs well suited for a broad range of astronomical imaging applications~\cite{Marrufo_Villalpando_2024}, motivating efforts to qualify the technology for operation in space.
+Skipper-CCDs are silicon imagers that achieve ultra-low readout noise through a floating-gate amplifier that enables repeated, non-destructive measurements of the charge in each pixel~\cite{moroni:2011skipperCCD}. By averaging $N$ samples of each pixel, the readout noise is reduced as $\sigma_N\propto1/\sqrt{N}$, enabling sub-electron noise performance~\cite{tiffenberg:2017skipper}. This sub-electron readout noise combined with low dark current has enabled high-sensitivity searches for rare events (Ref.~\cite{adari:2025SENSEI} and references therein). These same characteristics make Skipper-CCDs well suited for a broad range of astronomical imaging applications~\cite{Marrufo_Villalpando_2024}, motivating efforts to qualify the technology for operation in space.
 
-Radiation tolerance is a key consideration for the space qualification of Skipper-CCDs. The devices studied in this work are prototype Skipper-CCDs designed for the Oscura experiment~\cite{vergara:2024Oscura}. These devices are fabricated on high-resistivity \textit{n}-type silicon and employ a buried \textit{p}-channel architecture developed at Lawrence Berkeley National Laboratory~\cite{holland:2003LBNL}. For X-ray spectroscopy, sensor thickness and depletion depth are key design parameters that determine the detection efficiency as a function of energy. The Oscura prototype devices can be fully depleted over a thickness of 725~$\mu$m, providing an X-ray absorption probability $\gtrsim$99\% at 10~keV.
+The devices studied in this work are prototype Skipper-CCDs designed for the Oscura experiment~\cite{vergara:2024Oscura}. These devices are fabricated on high-resistivity \textit{n}-type silicon and employ a buried \textit{p}-channel architecture developed at Lawrence Berkeley National Laboratory~\cite{holland:2003LBNL}. For X-ray spectroscopy, sensor thickness and depletion depth determine the detection efficiency as a function of energy. \ns{The Oscura prototype devices can be fully depleted over a thickness of 725~$\mu$m, providing an X-ray absorption probability $\gtrsim$99\% at 10~keV.}
 The specifications and operating parameters for the Oscura prototype devices are summarized in Table~\ref{tab:sensor_summary}, with DarkNESS flight configurations indicated for comparison.
 
 \begin{table}[h]
@@ -129,16 +149,22 @@ Si thickness & 725/(500)\textsuperscript{\textasteriskcentered}~$\mu$m & & \\
 \end{tabularx}
 \end{table}
 
-While the Oscura prototype sensors form the basis of this study, the devices planned for the DarkNESS mission differ in several respects. The DarkNESS flight sensors incorporate a 50~nm aluminum entrance window to suppress optical and near-infrared loading in LEO while preserving high transmission of X-rays~\cite{botti_2026}. In addition, the silicon bulk is thinned from $725~\mu$m to 500~$\mu$m to reduce the number of pixels affected by charged-particle tracks during LEO operation~\cite{alpine:2025ASR}. Despite several mission-driven design differences, the Oscura prototype sensors provide a suitable proxy for the DarkNESS flight devices to study radiation-induced changes in X-ray spectral performance.
+%While the Oscura prototype sensors form the basis of this study, the devices planned for the DarkNESS mission differ in several respects. 
+The DarkNESS flight sensors differ from the Oscura prototypes studied here in several respects.
+They incorporate a 50~nm aluminum entrance window to suppress optical and near-infrared loading in LEO while preserving high transmission of X-rays~\cite{botti_2026}. In addition, the silicon bulk is thinned from 725~$\mu$m to 500~$\mu$m to reduce the number of pixels affected by charged-particle tracks during LEO operation~\cite{alpine:2025ASR}. 
+These measurements of the Oscura prototypes provide a basis for assessing the impact of radiation damage on X-ray performance of the DarkNESS mission.
+%Despite several mission-driven design differences, the Oscura prototype sensors provide a suitable proxy for the DarkNESS flight devices to study radiation-induced changes in X-ray spectral performance.
 
 
 \section{Proton Irradiation}
 \label{sec:irradiation}
 
 
-Skipper-CCDs were irradiated at the Northwestern Medicine Proton Center in August 2023 using a clinical 217~MeV proton therapy beam to study the impact of proton-induced displacement damage on detector performance. The laboratory beam provides a monoenergetic, high-energy proton exposure that serves as a controlled reference for interpreting radiation-induced degradation expected during multi-year operation in LEO.
-
-The sensor analyzed in this work was irradiated alongside a set of Skipper-CCDs under the conditions described in Refs.~\cite{roach:2024ProtonIrradiation,vergara:2025JINST}, with the sensors held at room temperature and unbiased during exposure. The devices were mounted in a $2\times2$ array such that the beam intersected the central point between the four sensors (Fig.~\ref{fig:configuration}). Each sensor is read out by four independent amplifiers located at the corners of the device, providing separate readout of the four quadrants. In this configuration, radiation damage can affect both the charge-transfer properties of a quadrant and the response of its associated readout amplifier, requiring both effects to be evaluated independently. \phx{Quadrant labels combine sensor and amplifier numbers. The prefix B identifies the beam-tested sensor, and C identifies the separate control sensor. B2 and B4 are quadrants of the beam-tested sensor. C2 is quadrant 2 of the control sensor.}
+%Skipper-CCDs were irradiated at the Northwestern Medicine Proton Center in August 2023 using a 217~MeV proton therapy beam to study the impact of proton-induced displacement damage on detector performance. 
+%The laboratory beam provides a monoenergetic, high-energy proton exposure that serves as a controlled reference for interpreting radiation-induced degradation expected during multi-year operation in LEO.
+%The sensor analyzed in this work was irradiated alongside a set of Skipper-CCDs under the conditions described in Refs.~\cite{roach:2024ProtonIrradiation,vergara:2025JINST}, with the sensors held at room temperature and unbiased during exposure. 
+Skipper-CCDs were irradiated at the Northwestern Medicine Proton Center in August 2023 using a 217~MeV proton therapy beam to study proton-induced displacement damage~\cite{roach:2024ProtonIrradiation,vergara:2025JINST}. The sensors, including the one analyzed in this work, were held at room temperature and unbiased during exposure.
+The devices were mounted in a $2\times2$ array such that the beam intersected the central point between the four sensors (Fig.~\ref{fig:configuration}). \phx{Each sensor has four readout amplifiers, one per corner, that read out separate quadrants of the active area.} In this configuration, radiation damage can affect both the charge-transfer properties of a quadrant and the response of its associated readout amplifier, requiring both effects to be evaluated independently. \phx{Quadrant labels combine sensor and amplifier numbers. The prefix B identifies the beam-tested sensor, and C identifies the separate control sensor. B2 and B4 are quadrants of the beam-tested sensor. C2 is quadrant 2 of the control sensor.}
 
 \phx{On the beam-tested sensor}, quadrant~4 (\phx{B4}) received the full beam fluence, while an adjacent quadrant~2 (\phx{B2}) provides the primary on-chip reference region. Although the beam footprint partially overlapped neighboring quadrants, only the amplifier associated with quadrant~4 was within the high-fluence region, and the other amplifiers remained outside the beam core. A separate non-irradiated prototype Skipper-CCD was also studied, with quadrant~2 (\phx{C2}) selected for comparison. The irradiated quadrant received a fluence of $8.4\times10^{10}\,\mathrm{p\,cm^{-2}}$, corresponding to a displacement-damage dose of $1.6\times10^{8}\,\mathrm{MeV\,g^{-1}}$ (Si).
 
@@ -347,8 +373,11 @@ In parallel, ongoing work focuses on the development of improved event-clusterin
 
 Additional irradiation campaigns at fluences corresponding to the expected three-year end-of-mission exposure will allow clustering robustness to be assessed under representative LEO damage conditions. Dedicated reconstruction strategies targeting deferred-charge morphologies will also be explored, with the aim of recovering misclassified X-ray events while maintaining effective background rejection.
 
+
 \acknowledgments
 The authors thank the staff of the Northwestern Medicine Proton Center for support during beam tests. The fully depleted Skipper-CCD was developed at Lawrence Berkeley National Laboratory, as were the designs described in this work. The authors are grateful for the support of the Heising-Simons Foundation under Grant No.~2023--4612 and 2023--4611. This work is supported by the Fermilab Laboratory Directed Research and Development (LDRD) program. Fermilab operates under U.S. Department of Energy (DOE) contract No. DE-AC02-07CH11359. This work is partially supported by NASA APRA award No.\ 80NSSC22K1411.
+
+\nolinenumbers
 
 \addcontentsline{toc}{section}{References}
 \bibliographystyle{JHEP}

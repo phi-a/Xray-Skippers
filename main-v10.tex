@@ -75,7 +75,7 @@ DarkNESS will operate in low-Earth orbit, where trapped protons induce displacem
 %A sensor was exposed to 217~MeV protons at a fluence of $8.4\times10^{10}\,\mathrm{p\,cm^{-2}}$, corresponding to a displacement-damage dose \textcolor{blue}{3--8} times the three-year expectation for representative mid-inclination and Sun-synchronous low-Earth orbits. 
 One quadrant of a Skipper-CCD was exposed to 217~MeV protons at a fluence of $8.4\times10^{10}$~p\,cm$^{-2}$, corresponding to a displacement-damage dose of $1.6\times10^8$~MeV\,g$^{-1}$ in silicon.
 This dose is approximately 3.5 and 8 times the expected three-year dose in representative Sun-synchronous and mid-inclination low-Earth orbits, respectively.
-A $^{55}$Fe source was used to compare the energy resolution of the beam-exposed quadrant, a quadrant outside the beam footprint, and a non-irradiated reference sensor.
+A $^{55}$Fe source was used to compare the energy resolution of the beam-exposed quadrant, a quadrant outside the beam core, and a non-irradiated reference sensor.
 %A $^{55}$Fe source was used to compare the energy resolution of the beam-exposed quadrant to adjacent unexposed quadrants and a non-irradiated reference sensor.
 %\textcolor{blue}{These measurements quantify radiation-induced spectral degradation in Skipper-CCDs and provide model-dependent bounds on the end-of-life X-ray energy resolution for DarkNESS operation in low-Earth orbit.}
 \ns{The beam-exposed quadrant exhibited a FWHM energy resolution of $352\pm9$~eV at 5.9~keV, compared with $169\pm1$~eV in the non-irradiated reference sensor.}
@@ -159,7 +159,7 @@ These measurements of the Oscura prototypes provide a basis for assessing the im
  
 Skipper-CCDs were irradiated at the Northwestern Medicine Proton Center in August 2023 using a 217~MeV proton therapy beam to study the effects of proton-induced displacement damage~\cite{roach:2024ProtonIrradiation,vergara:2025JINST}. The sensors were held at room temperature and unbiased during irradiation. Four devices were mounted in a $2\times2$ array, with the beam centered on the intersection of the four sensors (Fig.~\ref{fig:configuration}). In this configuration, only one quadrant of each sensor received the full beam fluence.
 
-\ns{The quadrants are labeled according to their sensor and readout amplifier: B denotes the beam-tested sensor, C denotes the non-irradiated control sensor, and the number identifies the amplifier.}  Quadrant~4 of the beam-tested sensor (\phx{B4}) received the full beam fluence, while quadrant~2 (\phx{B2}) was located outside the beam footprint and serves as an on-chip reference. Although the beam footprint partially overlapped neighboring quadrants, only the amplifier associated with quadrant~4 was within the high-fluence region. A non-irradiated Skipper-CCD was also studied as a control, with quadrant~2 (\phx{C2}) selected for analysis.  
+\ns{The quadrants are labeled according to their sensor and readout amplifier: B denotes the beam-tested sensor, C denotes the non-irradiated control sensor, and the number identifies the amplifier.}  Quadrant~4 of the beam-tested sensor (\phx{B4}) received the full beam fluence, while quadrant~2 (\phx{B2}) was located outside the beam core and serves as an on-chip reference. Although the beam footprint partially overlapped neighboring quadrants, only the amplifier associated with quadrant~4 was within the high-fluence region. A non-irradiated Skipper-CCD was also studied as a control, with quadrant~2 (\phx{C2}) selected for analysis.
 
 The irradiated quadrant received a fluence of $8.4\times10^{10}\,\mathrm{p\,cm^{-2}}$. To relate this exposure to the radiation environments expected in orbit, the laboratory irradiation is characterized in terms of displacement-damage dose (DDD). For a monoenergetic proton beam, DDD is the product of the proton fluence and the non-ionizing energy loss (NIEL) evaluated at the incident proton energy~\cite{Summers_1993}. At 217~MeV, the delivered fluence corresponds to a DDD of $1.6\times10^{8}\,\mathrm{MeV\,g^{-1}}$ in silicon. To compare the laboratory dose with the expected radiation exposure during DarkNESS operation, trapped-proton flux spectra from the AP9 model~\cite{Ginet_AP9} are folded with silicon NIEL to calculate displacement-damage dose rates for two representative orbits. Using the 95th-percentile doses described in Section~\ref{sec:radiation}, the laboratory dose corresponds to approximately 23~years using an International Space Station (ISS) reference orbit at 410~km and $51.6^\circ$ inclination, and approximately 10~years in a Sun-synchronous orbit (SSO) at 550~km and $97.0^\circ$ inclination. These orbits bracket the range of radiation environments relevant for the DarkNESS mission.
 
@@ -268,7 +268,7 @@ Figure~\ref{fig:segmented_spectra} presents the Mn--K$\alpha$ response for \text
   \centering
   \includegraphics[width=\textwidth]{figures/XRAY-GAIN-segmentation1.png}
   \caption{Uncalibrated $^{55}$Fe \textcolor{blue}{clustered spectra} (ADU) distributions for vertically segmented, 100-row
-  subsets of (a)~\phx{B2} and (b)~\phx{B4}; legends give the gain fitted independently within each segment.
+  subsets of (a)~\phx{B2} and (b)~\phx{B4}; legends give the gain fitted independently within each segment. The segmented spectra include all cluster grades.
   \textcolor{blue}{The B2 segments have similar, symmetric line shapes, with fitted gains spanning 180.24--181.95~ADU/e$^-$, a range below 1\% over rows 0--600.} The \phx{B4} segments shift progressively to lower
   \textcolor{blue}{cluster fluxes} and develop enhanced low-energy tailing with increasing transfer distance, confirming
   that the observed broadening is intrinsic to the irradiated segment rather than an artifact of
@@ -295,7 +295,7 @@ Increased CTI in the irradiated quadrant also leads to a redistribution of event
 % ======================================================================
 \begin{table}[h]
 \centering
-\caption{Cluster Morphology Distribution}
+\caption{Cluster Morphology Distribution (Rounded Mean Counts per Image)}
 \label{tab:morphology}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccc}
 \toprule
@@ -408,7 +408,7 @@ SSO ($97.0^\circ$) & 3 yr & $8.66\times 10^{9}$ & \phx{$4.60\times 10^{7}$} & \t
 
 \section{Conclusions and Future Work}
 \label{sec:conclusions}
-This work characterizes the effects of proton irradiation on the X-ray spectral performance of thick, fully depleted p-channel Skipper-CCDs. $^{55}$Fe X-ray spectroscopy was used to compare a beam-exposed quadrant with an on-chip reference quadrant and a non-irradiated control sensor. Although the Skipper amplifier remained operational after irradiation, the beam-exposed quadrant exhibited spectral broadening, low-energy tailing, and reconstructed fewer compact X-ray events. The energy resolution at 5.9~keV was 352~eV FWHM in the beam-exposed quadrant, compared with 169~eV in the non-irradiated reference quadrant. These measurements were used to calibrate two empirical dose-scaling models for DarkNESS. After three years in orbit, the projected energy resolution at 5.9~keV ranges from 174 to 193~eV FWHM for the ISS-like orbit and from 191 to 222~eV FWHM for the SSO case.
+This work characterizes the effects of proton irradiation on the X-ray spectral performance of thick, fully depleted p-channel Skipper-CCDs. $^{55}$Fe X-ray spectroscopy was used to compare a beam-exposed quadrant with an on-chip reference quadrant and a non-irradiated control sensor. Although the Skipper amplifier remained operational after irradiation, the beam-exposed quadrant exhibited spectral broadening, low-energy tailing, and fewer reconstructed compact X-ray events. The energy resolution at 5.9~keV was 352~eV FWHM in the beam-exposed quadrant, compared with 169~eV in the non-irradiated reference quadrant. These measurements were used to calibrate two empirical dose-scaling models for DarkNESS. After three years in orbit, the projected energy resolution at 5.9~keV ranges from 174 to 193~eV FWHM for the ISS-like orbit and from 191 to 222~eV FWHM for the SSO case.
 
 %\textcolor{blue}{Anchoring the two dose-scaling models to the measured line widths and projected in-orbit DDD from AP9 displacement-damage doses provides model-dependent bounds on the end-of-life X-ray energy resolution for DarkNESS in LEO.} The irradiation campaign presented here was performed at room temperature with the sensors unbiased; follow-up irradiation studies will extend this work to cold, biased operating conditions representative of in-orbit DarkNESS operation~\cite{roach2026situcryogeniccharacterizationproton}.
 
